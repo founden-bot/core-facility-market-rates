@@ -1,0 +1,223 @@
+service,field,unit,region,currency,customer,cores,lower_quarter,middle,upper_quarter,prices_read,labweave_page
+"Confocal microscope, run by the user",Light microscopy,hour,United States,USD,other universities,26,38.5,52,79.25,2026-12-23,https://labweave.co/labs/market-rates/confocal-user
+"Confocal microscope, run by the user",Light microscopy,hour,United States,USD,companies,23,43.08,61.18,93.78,2026-12-23,https://labweave.co/labs/market-rates/confocal-user
+"Confocal microscope, run by the user",Light microscopy,hour,Europe,EUR,other universities,17,22,23.54,30.63,2026-12-23,https://labweave.co/labs/market-rates/confocal-user
+"Confocal microscope, run by the user",Light microscopy,hour,Europe,EUR,companies,13,31.36,68.34,130,2026-12-23,https://labweave.co/labs/market-rates/confocal-user
+"Confocal microscope, with staff",Light microscopy,hour,United States,USD,other universities,9,65,85,110,2026-12-23,https://labweave.co/labs/market-rates/confocal-staff
+"Confocal microscope, with staff",Light microscopy,hour,United States,USD,companies,7,75.72,110,203.72,2026-12-23,https://labweave.co/labs/market-rates/confocal-staff
+Spinning disk confocal,Light microscopy,hour,United States,USD,other universities,10,44.94,58.5,63.3,2026-12-23,https://labweave.co/labs/market-rates/spinning-disk
+Spinning disk confocal,Light microscopy,hour,United States,USD,companies,9,60,63,101.68,2026-12-23,https://labweave.co/labs/market-rates/spinning-disk
+Spinning disk confocal,Light microscopy,hour,Europe,EUR,other universities,6,17.58,27.36,41.11,2026-12-23,https://labweave.co/labs/market-rates/spinning-disk
+Widefield fluorescence microscope,Light microscopy,hour,United States,USD,other universities,13,26.86,30.8,47.17,2026-12-23,https://labweave.co/labs/market-rates/widefield
+Widefield fluorescence microscope,Light microscopy,hour,United States,USD,companies,12,31,61.56,108,2026-12-23,https://labweave.co/labs/market-rates/widefield
+Widefield fluorescence microscope,Light microscopy,hour,Europe,EUR,other universities,15,8.7,13.34,16,2026-12-23,https://labweave.co/labs/market-rates/widefield
+Widefield fluorescence microscope,Light microscopy,hour,Europe,EUR,companies,10,27.27,35.85,39.13,2026-12-23,https://labweave.co/labs/market-rates/widefield
+Super-resolution microscope,Light microscopy,hour,United States,USD,other universities,7,45.25,60,81,2026-12-23,https://labweave.co/labs/market-rates/super-resolution
+Super-resolution microscope,Light microscopy,hour,United States,USD,companies,7,49,87,94.06,2026-12-23,https://labweave.co/labs/market-rates/super-resolution
+Super-resolution microscope,Light microscopy,hour,Europe,EUR,other universities,6,15.61,19.71,30.72,2026-12-23,https://labweave.co/labs/market-rates/super-resolution
+Super-resolution microscope,Light microscopy,hour,Europe,EUR,companies,6,60.63,79.31,102.07,2026-12-23,https://labweave.co/labs/market-rates/super-resolution
+Multiphoton microscope,Light microscopy,hour,United States,USD,other universities,8,36.87,53.27,79.42,2026-12-23,https://labweave.co/labs/market-rates/multiphoton
+Multiphoton microscope,Light microscopy,hour,United States,USD,companies,8,43.4,71.81,99.75,2026-12-23,https://labweave.co/labs/market-rates/multiphoton
+Multiphoton microscope,Light microscopy,hour,Europe,EUR,other universities,5,25,25.3,32.05,2026-12-23,https://labweave.co/labs/market-rates/multiphoton
+Light sheet microscope,Light microscopy,hour,United States,USD,other universities,7,39.61,45,53.18,2026-12-23,https://labweave.co/labs/market-rates/light-sheet
+Light sheet microscope,Light microscopy,hour,United States,USD,companies,7,41.68,50,70.18,2026-12-23,https://labweave.co/labs/market-rates/light-sheet
+Light sheet microscope,Light microscopy,hour,Europe,EUR,other universities,7,14.24,15.9,24.75,2026-12-23,https://labweave.co/labs/market-rates/light-sheet
+Light sheet microscope,Light microscopy,hour,Europe,EUR,companies,5,22.08,75.22,108,2026-12-23,https://labweave.co/labs/market-rates/light-sheet
+"Slide scanning, brightfield",Light microscopy,slide,United States,USD,other universities,10,10,14.12,19.88,2026-12-23,https://labweave.co/labs/market-rates/slide-scan
+"Slide scanning, brightfield",Light microscopy,slide,United States,USD,companies,6,25.4,30.56,36.38,2026-12-23,https://labweave.co/labs/market-rates/slide-scan
+"Slide scanning, fluorescence",Light microscopy,slide,United States,USD,other universities,8,16,22.1,54.25,2026-12-23,https://labweave.co/labs/market-rates/slide-scan-fluorescence
+"Slide scanning, fluorescence",Light microscopy,slide,United States,USD,companies,6,26.35,54.7,73.75,2026-12-23,https://labweave.co/labs/market-rates/slide-scan-fluorescence
+Image analysis workstation,Light microscopy,hour,United States,USD,other universities,11,18.25,22.05,26.93,2026-12-23,https://labweave.co/labs/market-rates/image-workstation
+Image analysis workstation,Light microscopy,hour,United States,USD,companies,11,17.8,22.5,29.5,2026-12-23,https://labweave.co/labs/market-rates/image-workstation
+Image analysis workstation,Light microscopy,hour,Europe,EUR,other universities,7,6.36,10,14,2026-12-23,https://labweave.co/labs/market-rates/image-workstation
+Slide scanner time,Light microscopy,hour,United States,USD,other universities,10,42.13,66.54,77.71,2026-12-23,https://labweave.co/labs/market-rates/slide-scanner-time
+Slide scanner time,Light microscopy,hour,United States,USD,companies,8,51.5,71.26,103.91,2026-12-23,https://labweave.co/labs/market-rates/slide-scanner-time
+Slide scanner time,Light microscopy,hour,Europe,EUR,other universities,5,6,20.74,31.1,2026-12-23,https://labweave.co/labs/market-rates/slide-scanner-time
+Stereo microscope,Light microscopy,hour,Europe,EUR,other universities,5,2.19,5.73,10,2026-12-23,https://labweave.co/labs/market-rates/stereo-microscope
+"Transmission electron microscope, run by the user",Electron microscopy,hour,United States,USD,other universities,17,85,109.6,130,2026-12-23,https://labweave.co/labs/market-rates/tem-user
+"Transmission electron microscope, run by the user",Electron microscopy,hour,United States,USD,companies,14,138.75,180,295.75,2026-12-23,https://labweave.co/labs/market-rates/tem-user
+"Transmission electron microscope, run by the user",Electron microscopy,hour,Europe,EUR,other universities,8,56.48,68.39,83.86,2026-12-23,https://labweave.co/labs/market-rates/tem-user
+"Transmission electron microscope, run by the user",Electron microscopy,hour,Europe,EUR,companies,9,94.26,178,240,2026-12-23,https://labweave.co/labs/market-rates/tem-user
+"Scanning electron microscope, run by the user",Electron microscopy,hour,United States,USD,other universities,18,52.95,72.12,99.68,2026-12-23,https://labweave.co/labs/market-rates/sem-user
+"Scanning electron microscope, run by the user",Electron microscopy,hour,United States,USD,companies,17,80,158,223,2026-12-23,https://labweave.co/labs/market-rates/sem-user
+"Scanning electron microscope, run by the user",Electron microscopy,hour,Europe,EUR,other universities,8,43.75,48.56,64.88,2026-12-23,https://labweave.co/labs/market-rates/sem-user
+"Scanning electron microscope, run by the user",Electron microscopy,hour,Europe,EUR,companies,8,64.27,97.13,151.11,2026-12-23,https://labweave.co/labs/market-rates/sem-user
+FIB-SEM,Electron microscopy,hour,United States,USD,other universities,13,95.73,120,168,2026-12-23,https://labweave.co/labs/market-rates/fib-sem
+FIB-SEM,Electron microscopy,hour,United States,USD,companies,10,166.45,249.63,298,2026-12-23,https://labweave.co/labs/market-rates/fib-sem
+FIB-SEM,Electron microscopy,hour,Europe,EUR,other universities,5,54.07,59.23,70.57,2026-12-23,https://labweave.co/labs/market-rates/fib-sem
+FIB-SEM,Electron microscopy,hour,Europe,EUR,companies,5,147.02,197.35,324,2026-12-23,https://labweave.co/labs/market-rates/fib-sem
+Cryo-EM at 300 kV (Titan Krios),Electron microscopy,day,United States,USD,other universities,7,2173.6,2399.09,3414.57,2026-12-23,https://labweave.co/labs/market-rates/cryo-em-300kv
+Cryo-EM at 300 kV (Titan Krios),Electron microscopy,day,Europe,EUR,other universities,5,1110.55,2450,2639.79,2026-12-23,https://labweave.co/labs/market-rates/cryo-em-300kv
+Cryo-EM screening at 200 kV,Electron microscopy,hour,United States,USD,other universities,8,79.38,111.25,134.29,2026-12-23,https://labweave.co/labs/market-rates/cryo-em-screening
+Cryo-EM screening at 200 kV,Electron microscopy,hour,United States,USD,companies,6,207.05,240,293.5,2026-12-23,https://labweave.co/labs/market-rates/cryo-em-screening
+Ultramicrotome,Electron microscopy,hour,United States,USD,other universities,6,30,52,62.75,2026-12-23,https://labweave.co/labs/market-rates/ultramicrotome
+"Flow cytometer, run by the user",Flow cytometry and cell sorting,hour,United States,USD,other universities,15,57.47,90,108.5,2026-12-23,https://labweave.co/labs/market-rates/analyzer-user
+"Flow cytometer, run by the user",Flow cytometry and cell sorting,hour,United States,USD,companies,15,65,100,109.64,2026-12-23,https://labweave.co/labs/market-rates/analyzer-user
+"Flow cytometer, run by the user",Flow cytometry and cell sorting,hour,Europe,EUR,other universities,9,25,48.86,71.76,2026-12-23,https://labweave.co/labs/market-rates/analyzer-user
+"Flow cytometer, run by the user",Flow cytometry and cell sorting,hour,Europe,EUR,companies,12,54.94,95.68,134.79,2026-12-23,https://labweave.co/labs/market-rates/analyzer-user
+"Flow cytometer, with staff",Flow cytometry and cell sorting,hour,United States,USD,other universities,6,129.75,145.5,189,2026-12-23,https://labweave.co/labs/market-rates/analyzer-staff
+"Flow cytometer, with staff",Flow cytometry and cell sorting,hour,United States,USD,companies,5,156,170,200,2026-12-23,https://labweave.co/labs/market-rates/analyzer-staff
+"Flow cytometer, with staff",Flow cytometry and cell sorting,hour,Europe,EUR,companies,6,120.25,143,175.8,2026-12-23,https://labweave.co/labs/market-rates/analyzer-staff
+Cell sorting with an operator,Flow cytometry and cell sorting,hour,United States,USD,other universities,11,136.75,197.4,218.13,2026-12-23,https://labweave.co/labs/market-rates/sorter-staff
+Cell sorting with an operator,Flow cytometry and cell sorting,hour,United States,USD,companies,9,150,197.4,200,2026-12-23,https://labweave.co/labs/market-rates/sorter-staff
+Cell sorting with an operator,Flow cytometry and cell sorting,hour,Europe,EUR,other universities,13,60,90,111.85,2026-12-23,https://labweave.co/labs/market-rates/sorter-staff
+Cell sorting with an operator,Flow cytometry and cell sorting,hour,Europe,EUR,companies,15,109.47,162.13,190,2026-12-23,https://labweave.co/labs/market-rates/sorter-staff
+"Cell sorter, run by the user",Flow cytometry and cell sorting,hour,United States,USD,other universities,7,101.9,124.81,154.5,2026-12-23,https://labweave.co/labs/market-rates/sorter-user
+"Cell sorter, run by the user",Flow cytometry and cell sorting,hour,United States,USD,companies,7,127.9,170,177.45,2026-12-23,https://labweave.co/labs/market-rates/sorter-user
+Imaging flow cytometer,Flow cytometry and cell sorting,hour,United States,USD,other universities,5,67.32,116.5,123.38,2026-12-23,https://labweave.co/labs/market-rates/imaging-cytometer
+Imaging flow cytometer,Flow cytometry and cell sorting,hour,United States,USD,companies,5,97.57,123.38,155,2026-12-23,https://labweave.co/labs/market-rates/imaging-cytometer
+Sanger sequencing,Sequencing runs,reaction,United States,USD,other universities,9,5.4,7.5,12,2026-12-23,https://labweave.co/labs/market-rates/sanger
+Sanger sequencing,Sequencing runs,reaction,United States,USD,companies,8,6.7,8.5,11.8,2026-12-23,https://labweave.co/labs/market-rates/sanger
+NextSeq 1000/2000 P1 flow cell,Sequencing runs,flow cell,United States,USD,other universities,12,1703.25,1956.5,2565.38,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p1
+NextSeq 1000/2000 P1 flow cell,Sequencing runs,flow cell,United States,USD,companies,11,1698.7,2072,3042,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p1
+NextSeq 1000/2000 P2 flow cell,Sequencing runs,flow cell,United States,USD,other universities,11,3298,3847.48,5059.5,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p2
+NextSeq 1000/2000 P2 flow cell,Sequencing runs,flow cell,United States,USD,companies,10,3106.63,4326,5303.75,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p2
+NextSeq 2000 P3 flow cell,Sequencing runs,flow cell,United States,USD,other universities,7,4102,5253,5802.5,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p3
+NextSeq 2000 P3 flow cell,Sequencing runs,flow cell,United States,USD,companies,8,3789.75,4971.5,6266.88,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p3
+NextSeq 2000 P4 flow cell,Sequencing runs,flow cell,United States,USD,other universities,6,4429.39,6643.54,7180.63,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p4
+NextSeq 2000 P4 flow cell,Sequencing runs,flow cell,United States,USD,companies,6,3905.63,5736.75,8346.75,2026-12-23,https://labweave.co/labs/market-rates/nextseq-p4
+MiSeq v3 run,Sequencing runs,run,United States,USD,other universities,6,2150,2367,3663.25,2026-12-23,https://labweave.co/labs/market-rates/miseq-v3
+MiSeq v3 run,Sequencing runs,run,United States,USD,companies,5,2250,2300,2434,2026-12-23,https://labweave.co/labs/market-rates/miseq-v3
+MiSeq i100 25M run,Sequencing runs,run,United States,USD,other universities,7,1556.88,1620,1957.83,2026-12-23,https://labweave.co/labs/market-rates/miseq-i100
+MiSeq i100 25M run,Sequencing runs,run,United States,USD,companies,5,1590,1620,2185,2026-12-23,https://labweave.co/labs/market-rates/miseq-i100
+"NovaSeq X 25B lane, 300 cycles",Sequencing runs,lane,United States,USD,other universities,6,3189,3420.5,3481,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-25b-lane
+"NovaSeq X 25B lane, 300 cycles",Sequencing runs,lane,United States,USD,companies,6,3189,3444.5,4136.5,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-25b-lane
+"NovaSeq X 10B lane, 300 cycles",Sequencing runs,lane,United States,USD,other universities,8,1905.7,1934,2021.6,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-10b-lane
+"NovaSeq X 10B lane, 300 cycles",Sequencing runs,lane,United States,USD,companies,7,1901.4,1918,2289.72,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-10b-lane
+"NovaSeq X 10B flow cell, 300 cycles",Sequencing runs,flow cell,United States,USD,other universities,5,10150.25,14000,15280,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-10b
+"NovaSeq X 25B flow cell, 300 cycles",Sequencing runs,flow cell,United States,USD,other universities,6,23104.06,23708.13,25264.14,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-25b
+PacBio Revio SMRT Cell,Sequencing runs,cell,United States,USD,other universities,6,2100,2205,2457.08,2026-12-23,https://labweave.co/labs/market-rates/revio-cell
+Nanopore PromethION flow cell,Sequencing runs,flow cell,Europe,EUR,other universities,5,1154.99,1159.86,1276.24,2026-12-23,https://labweave.co/labs/market-rates/promethion-cell
+"NovaSeq X 1.5B flow cell, 100 cycles",Sequencing runs,flow cell,United States,USD,other universities,6,2882.01,3474.02,4287.19,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-1-5b-100
+"NovaSeq X 10B flow cell, 100 cycles",Sequencing runs,flow cell,United States,USD,other universities,5,7800,11200,11200,2026-12-23,https://labweave.co/labs/market-rates/novaseq-x-10b-100
+mRNA library preparation,Library preparation and sample QC,sample,United States,USD,other universities,20,116.75,151.75,181.25,2026-12-23,https://labweave.co/labs/market-rates/mrna-library
+mRNA library preparation,Library preparation and sample QC,sample,United States,USD,companies,18,116.92,163.5,235,2026-12-23,https://labweave.co/labs/market-rates/mrna-library
+mRNA library preparation,Library preparation and sample QC,sample,Europe,EUR,other universities,5,83.71,142.15,151.13,2026-12-23,https://labweave.co/labs/market-rates/mrna-library
+Total RNA library preparation,Library preparation and sample QC,sample,United States,USD,other universities,16,195.5,220.25,250,2026-12-23,https://labweave.co/labs/market-rates/total-rna-library
+Total RNA library preparation,Library preparation and sample QC,sample,United States,USD,companies,13,196,250,258,2026-12-23,https://labweave.co/labs/market-rates/total-rna-library
+Small RNA library preparation,Library preparation and sample QC,sample,United States,USD,other universities,12,182.09,200,259.5,2026-12-23,https://labweave.co/labs/market-rates/small-rna-library
+Small RNA library preparation,Library preparation and sample QC,sample,United States,USD,companies,9,180,200,292.79,2026-12-23,https://labweave.co/labs/market-rates/small-rna-library
+Whole-genome DNA library preparation,Library preparation and sample QC,sample,United States,USD,other universities,24,99.38,119,147.63,2026-12-23,https://labweave.co/labs/market-rates/dna-library
+Whole-genome DNA library preparation,Library preparation and sample QC,sample,United States,USD,companies,21,102.5,134,200,2026-12-23,https://labweave.co/labs/market-rates/dna-library
+Whole-genome DNA library preparation,Library preparation and sample QC,sample,Europe,EUR,other universities,5,73.05,106.61,140.25,2026-12-23,https://labweave.co/labs/market-rates/dna-library
+Exome library with capture,Library preparation and sample QC,sample,United States,USD,other universities,6,270.68,357.5,406,2026-12-23,https://labweave.co/labs/market-rates/exome-library
+"ChIP-seq, CUT&RUN or ATAC-seq library",Library preparation and sample QC,sample,United States,USD,other universities,10,168,178,200,2026-12-23,https://labweave.co/labs/market-rates/chip-atac-library
+"ChIP-seq, CUT&RUN or ATAC-seq library",Library preparation and sample QC,sample,United States,USD,companies,9,199,200,232.5,2026-12-23,https://labweave.co/labs/market-rates/chip-atac-library
+16S or amplicon library,Library preparation and sample QC,sample,United States,USD,other universities,6,58.67,96.35,167.25,2026-12-23,https://labweave.co/labs/market-rates/amplicon-library
+16S or amplicon library,Library preparation and sample QC,sample,United States,USD,companies,5,94.19,129,180,2026-12-23,https://labweave.co/labs/market-rates/amplicon-library
+Long-read library (PacBio or Nanopore),Library preparation and sample QC,sample,United States,USD,other universities,8,749.38,920.75,1045.18,2026-12-23,https://labweave.co/labs/market-rates/long-read-library
+Long-read library (PacBio or Nanopore),Library preparation and sample QC,sample,United States,USD,companies,6,823.75,920.75,1105.67,2026-12-23,https://labweave.co/labs/market-rates/long-read-library
+"Bioanalyzer, TapeStation or Fragment Analyzer",Library preparation and sample QC,sample,United States,USD,other universities,19,12.88,15,20,2026-12-23,https://labweave.co/labs/market-rates/bioanalyzer
+"Bioanalyzer, TapeStation or Fragment Analyzer",Library preparation and sample QC,sample,United States,USD,companies,18,14,15.5,19.72,2026-12-23,https://labweave.co/labs/market-rates/bioanalyzer
+Qubit or fluorometric quantification,Library preparation and sample QC,sample,United States,USD,other universities,10,5.19,6.53,7,2026-12-23,https://labweave.co/labs/market-rates/qubit
+Qubit or fluorometric quantification,Library preparation and sample QC,sample,United States,USD,companies,9,6.25,7,8,2026-12-23,https://labweave.co/labs/market-rates/qubit
+DNA extraction,Library preparation and sample QC,sample,United States,USD,other universities,8,33.98,46.8,59,2026-12-23,https://labweave.co/labs/market-rates/dna-extraction
+DNA extraction,Library preparation and sample QC,sample,United States,USD,companies,7,31.31,47,61.99,2026-12-23,https://labweave.co/labs/market-rates/dna-extraction
+RNA extraction,Library preparation and sample QC,sample,United States,USD,other universities,5,43.2,48,66.25,2026-12-23,https://labweave.co/labs/market-rates/rna-extraction
+Low-input RNA library preparation,Library preparation and sample QC,sample,United States,USD,other universities,5,115,192.5,238.64,2026-12-23,https://labweave.co/labs/market-rates/low-input-rna-library
+10x Genomics 3' gene expression,Single-cell and spatial,sample,United States,USD,other universities,6,2143,2491,2983.75,2026-12-23,https://labweave.co/labs/market-rates/10x-3prime
+10x Genomics 3' gene expression,Single-cell and spatial,sample,United States,USD,companies,6,2143,2491,2983.75,2026-12-23,https://labweave.co/labs/market-rates/10x-3prime
+10x Genomics single-cell ATAC,Single-cell and spatial,sample,United States,USD,other universities,6,3061.75,3475,4031.5,2026-12-23,https://labweave.co/labs/market-rates/10x-atac
+10x Genomics single-cell ATAC,Single-cell and spatial,sample,United States,USD,companies,6,3061.75,3475,4813,2026-12-23,https://labweave.co/labs/market-rates/10x-atac
+"Whole proteome, label-free or DIA",Proteomics and mass spectrometry,sample,United States,USD,other universities,7,430.5,466.28,616.5,2026-12-23,https://labweave.co/labs/market-rates/proteome-lfq
+"Whole proteome, label-free or DIA",Proteomics and mass spectrometry,sample,United States,USD,companies,6,571.63,674,776.75,2026-12-23,https://labweave.co/labs/market-rates/proteome-lfq
+Protein digestion,Proteomics and mass spectrometry,sample,United States,USD,other universities,9,52.5,62.5,90,2026-12-23,https://labweave.co/labs/market-rates/digestion
+Protein digestion,Proteomics and mass spectrometry,sample,United States,USD,companies,8,69,95.05,132.14,2026-12-23,https://labweave.co/labs/market-rates/digestion
+Intact protein mass,Proteomics and mass spectrometry,sample,United States,USD,other universities,9,52,129,192,2026-12-23,https://labweave.co/labs/market-rates/intact-mass
+Intact protein mass,Proteomics and mass spectrometry,sample,United States,USD,companies,8,113.75,139.5,240.75,2026-12-23,https://labweave.co/labs/market-rates/intact-mass
+Orbitrap or timsTOF instrument time,Proteomics and mass spectrometry,hour,United States,USD,other universities,14,104.25,136.5,223.56,2026-12-23,https://labweave.co/labs/market-rates/orbitrap-hour
+Orbitrap or timsTOF instrument time,Proteomics and mass spectrometry,hour,United States,USD,companies,14,132.07,179,291.65,2026-12-23,https://labweave.co/labs/market-rates/orbitrap-hour
+Triple quadrupole LC-MS time,Proteomics and mass spectrometry,hour,United States,USD,other universities,7,87.75,93,144.4,2026-12-23,https://labweave.co/labs/market-rates/triple-quad-hour
+Triple quadrupole LC-MS time,Proteomics and mass spectrometry,hour,United States,USD,companies,6,100.13,135.75,234.61,2026-12-23,https://labweave.co/labs/market-rates/triple-quad-hour
+MALDI-TOF time,Proteomics and mass spectrometry,hour,United States,USD,other universities,7,101.75,155,264.8,2026-12-23,https://labweave.co/labs/market-rates/maldi-hour
+MALDI-TOF time,Proteomics and mass spectrometry,hour,United States,USD,companies,8,154,228,332.75,2026-12-23,https://labweave.co/labs/market-rates/maldi-hour
+MALDI-TOF mass of a sample,Proteomics and mass spectrometry,sample,United States,USD,other universities,7,47,51,91.95,2026-12-23,https://labweave.co/labs/market-rates/maldi-sample
+MALDI-TOF mass of a sample,Proteomics and mass spectrometry,sample,United States,USD,companies,6,81.25,100,138.25,2026-12-23,https://labweave.co/labs/market-rates/maldi-sample
+Accurate mass of a small molecule,Proteomics and mass spectrometry,sample,United States,USD,other universities,8,54,81.75,235.26,2026-12-23,https://labweave.co/labs/market-rates/small-molecule-ms
+Accurate mass of a small molecule,Proteomics and mass spectrometry,sample,United States,USD,companies,7,100,142.5,282.2,2026-12-23,https://labweave.co/labs/market-rates/small-molecule-ms
+Untargeted metabolomics,Proteomics and mass spectrometry,sample,United States,USD,other universities,5,105.5,180,205,2026-12-23,https://labweave.co/labs/market-rates/metabolomics-untargeted
+Untargeted metabolomics,Proteomics and mass spectrometry,sample,United States,USD,companies,5,150,240,262,2026-12-23,https://labweave.co/labs/market-rates/metabolomics-untargeted
+Targeted metabolomics panel,Proteomics and mass spectrometry,sample,United States,USD,other universities,9,83.31,126,150,2026-12-23,https://labweave.co/labs/market-rates/metabolomics-targeted
+Targeted metabolomics panel,Proteomics and mass spectrometry,sample,United States,USD,companies,9,100,126,195,2026-12-23,https://labweave.co/labs/market-rates/metabolomics-targeted
+Lipidomics,Proteomics and mass spectrometry,sample,United States,USD,other universities,9,108,147,187.5,2026-12-23,https://labweave.co/labs/market-rates/lipidomics
+Lipidomics,Proteomics and mass spectrometry,sample,United States,USD,companies,7,130,187.5,261,2026-12-23,https://labweave.co/labs/market-rates/lipidomics
+LC-MS/MS run of a prepared peptide sample,Proteomics and mass spectrometry,run,United States,USD,other universities,7,152,172.5,380.46,2026-12-23,https://labweave.co/labs/market-rates/lcms-run
+LC-MS/MS run of a prepared peptide sample,Proteomics and mass spectrometry,run,United States,USD,companies,6,205,243.75,417.88,2026-12-23,https://labweave.co/labs/market-rates/lcms-run
+Paraffin processing and embedding,Histology and pathology,block,United States,USD,other universities,11,13,15,16.89,2026-12-23,https://labweave.co/labs/market-rates/embedding
+Paraffin processing and embedding,Histology and pathology,block,United States,USD,companies,7,15.48,21.18,27.5,2026-12-23,https://labweave.co/labs/market-rates/embedding
+Paraffin processing and embedding,Histology and pathology,block,Europe,EUR,other universities,5,5,7.89,8.61,2026-12-23,https://labweave.co/labs/market-rates/embedding
+Unstained paraffin section,Histology and pathology,slide,United States,USD,other universities,9,5,5.5,7.59,2026-12-23,https://labweave.co/labs/market-rates/unstained-section
+Unstained paraffin section,Histology and pathology,slide,United States,USD,companies,7,4.94,5.14,15.47,2026-12-23,https://labweave.co/labs/market-rates/unstained-section
+Frozen section,Histology and pathology,slide,United States,USD,other universities,7,9.04,10,13.37,2026-12-23,https://labweave.co/labs/market-rates/cryosection
+H&E slide,Histology and pathology,slide,United States,USD,other universities,15,9.57,12.14,17.37,2026-12-23,https://labweave.co/labs/market-rates/he-stain
+H&E slide,Histology and pathology,slide,United States,USD,companies,10,18.03,21.08,27.47,2026-12-23,https://labweave.co/labs/market-rates/he-stain
+H&E slide,Histology and pathology,slide,Europe,EUR,other universities,5,3,4.08,10.81,2026-12-23,https://labweave.co/labs/market-rates/he-stain
+Special stain,Histology and pathology,slide,United States,USD,other universities,13,12,19.5,29.41,2026-12-23,https://labweave.co/labs/market-rates/special-stain
+Special stain,Histology and pathology,slide,United States,USD,companies,9,18,27.03,54.54,2026-12-23,https://labweave.co/labs/market-rates/special-stain
+"Immunohistochemistry, one antibody",Histology and pathology,slide,United States,USD,other universities,11,31.58,47.08,65.63,2026-12-23,https://labweave.co/labs/market-rates/ihc
+"Immunohistochemistry, one antibody",Histology and pathology,slide,United States,USD,companies,8,52.75,63.27,82.07,2026-12-23,https://labweave.co/labs/market-rates/ihc
+RNAscope or in situ hybridization,Histology and pathology,slide,United States,USD,other universities,5,112.43,231.51,287,2026-12-23,https://labweave.co/labs/market-rates/rnascope
+Tissue processing without embedding,Histology and pathology,sample,United States,USD,other universities,5,9.93,10,14.25,2026-12-23,https://labweave.co/labs/market-rates/tissue-processing
+NMR at 600 to 700 MHz,"NMR, X-ray and biophysics",hour,United States,USD,other universities,5,16,25,38.28,2026-12-23,https://labweave.co/labs/market-rates/nmr-600
+"X-ray diffraction, powder or thin film","NMR, X-ray and biophysics",hour,United States,USD,other universities,9,50,60,71,2026-12-23,https://labweave.co/labs/market-rates/powder-xrd
+"X-ray diffraction, powder or thin film","NMR, X-ray and biophysics",hour,United States,USD,companies,8,86.25,139.94,197.25,2026-12-23,https://labweave.co/labs/market-rates/powder-xrd
+Isothermal titration calorimetry,"NMR, X-ray and biophysics",hour,United States,USD,companies,5,27.54,75,80,2026-12-23,https://labweave.co/labs/market-rates/itc
+Circular dichroism,"NMR, X-ray and biophysics",hour,United States,USD,companies,5,45,75,100,2026-12-23,https://labweave.co/labs/market-rates/circular-dichroism
+Dynamic light scattering,"NMR, X-ray and biophysics",hour,United States,USD,other universities,8,33.88,50.15,68.69,2026-12-23,https://labweave.co/labs/market-rates/light-scattering
+Dynamic light scattering,"NMR, X-ray and biophysics",hour,United States,USD,companies,9,65.25,75,89.5,2026-12-23,https://labweave.co/labs/market-rates/light-scattering
+Small-angle X-ray scattering (SAXS),"NMR, X-ray and biophysics",hour,United States,USD,other universities,5,39.5,62.34,159,2026-12-23,https://labweave.co/labs/market-rates/saxs
+Small-angle X-ray scattering (SAXS),"NMR, X-ray and biophysics",hour,United States,USD,companies,5,141.68,165,190,2026-12-23,https://labweave.co/labs/market-rates/saxs
+Small-animal MRI,Animal models and imaging,hour,United States,USD,other universities,7,238.25,306.75,318.94,2026-12-23,https://labweave.co/labs/market-rates/mouse-mri
+Small-animal MRI,Animal models and imaging,hour,United States,USD,companies,5,308.15,367.5,375,2026-12-23,https://labweave.co/labs/market-rates/mouse-mri
+Micro-CT,Animal models and imaging,hour,United States,USD,other universities,8,73.79,171.5,192.75,2026-12-23,https://labweave.co/labs/market-rates/mouse-ct
+Micro-CT,Animal models and imaging,hour,United States,USD,companies,8,161.75,194.78,323.5,2026-12-23,https://labweave.co/labs/market-rates/mouse-ct
+Small-animal PET or SPECT,Animal models and imaging,hour,United States,USD,other universities,6,175.75,221,244.5,2026-12-23,https://labweave.co/labs/market-rates/mouse-pet
+Small-animal PET or SPECT,Animal models and imaging,hour,United States,USD,companies,6,232,330.5,445.5,2026-12-23,https://labweave.co/labs/market-rates/mouse-pet
+Optical imaging of animals (IVIS),Animal models and imaging,hour,United States,USD,other universities,7,84,124.4,143.55,2026-12-23,https://labweave.co/labs/market-rates/ivis
+Optical imaging of animals (IVIS),Animal models and imaging,hour,United States,USD,companies,7,117.18,150,200.45,2026-12-23,https://labweave.co/labs/market-rates/ivis
+Small-animal ultrasound,Animal models and imaging,hour,United States,USD,other universities,5,130.5,134.91,174,2026-12-23,https://labweave.co/labs/market-rates/ultrasound
+Sperm cryopreservation of a mouse line,Animal models and imaging,line,United States,USD,other universities,6,1086.75,1616.5,2731.25,2026-12-23,https://labweave.co/labs/market-rates/sperm-freezing
+IVF for a mouse line,Animal models and imaging,project,United States,USD,other universities,5,3337,4400,5363.88,2026-12-23,https://labweave.co/labs/market-rates/ivf
+Rederivation of a mouse line,Animal models and imaging,line,United States,USD,other universities,7,2264.5,2800,4309,2026-12-23,https://labweave.co/labs/market-rates/rederivation
+Mycoplasma test,"Cells, vectors and screening",sample,United States,USD,other universities,7,32,40.5,106,2026-12-23,https://labweave.co/labs/market-rates/mycoplasma-test
+Mycoplasma test,"Cells, vectors and screening",sample,United States,USD,companies,6,34.88,53.75,152.5,2026-12-23,https://labweave.co/labs/market-rates/mycoplasma-test
+PBMC isolation,"Cells, vectors and screening",sample,United States,USD,other universities,7,183.45,266.25,283.83,2026-12-23,https://labweave.co/labs/market-rates/pbmc
+PBMC isolation,"Cells, vectors and screening",sample,United States,USD,companies,7,204.38,297,337.1,2026-12-23,https://labweave.co/labs/market-rates/pbmc
+Luminex or MSD plate,"Cells, vectors and screening",plate,United States,USD,other universities,5,120,150,384,2026-12-23,https://labweave.co/labs/market-rates/luminex-plate
+Luminex or MSD plate,"Cells, vectors and screening",plate,United States,USD,companies,5,120,200,384,2026-12-23,https://labweave.co/labs/market-rates/luminex-plate
+Plate reader,"Cells, vectors and screening",hour,United States,USD,other universities,9,43.5,55,60,2026-12-23,https://labweave.co/labs/market-rates/plate-reader
+Plate reader,"Cells, vectors and screening",hour,United States,USD,companies,9,43.5,66,78.75,2026-12-23,https://labweave.co/labs/market-rates/plate-reader
+High-content imager,"Cells, vectors and screening",hour,United States,USD,other universities,7,97.25,114,119.1,2026-12-23,https://labweave.co/labs/market-rates/high-content-imager
+High-content imager,"Cells, vectors and screening",hour,United States,USD,companies,5,96,113,122,2026-12-23,https://labweave.co/labs/market-rates/high-content-imager
+Liquid handling robot,"Cells, vectors and screening",hour,United States,USD,other universities,8,89.5,123.5,260.8,2026-12-23,https://labweave.co/labs/market-rates/liquid-handler
+Liquid handling robot,"Cells, vectors and screening",hour,United States,USD,companies,6,109.31,184,267.8,2026-12-23,https://labweave.co/labs/market-rates/liquid-handler
+X-ray photoelectron spectroscopy (XPS),Materials and cleanroom,hour,United States,USD,other universities,7,73.57,95,96.85,2026-12-23,https://labweave.co/labs/market-rates/xps
+X-ray photoelectron spectroscopy (XPS),Materials and cleanroom,hour,United States,USD,companies,6,158.19,192.88,259.25,2026-12-23,https://labweave.co/labs/market-rates/xps
+Atomic force microscope,Materials and cleanroom,hour,United States,USD,other universities,12,45.88,60.79,80.34,2026-12-23,https://labweave.co/labs/market-rates/afm
+Atomic force microscope,Materials and cleanroom,hour,United States,USD,companies,11,103,156.98,175,2026-12-23,https://labweave.co/labs/market-rates/afm
+FTIR spectrometer,Materials and cleanroom,hour,United States,USD,other universities,7,35.15,50,61.5,2026-12-23,https://labweave.co/labs/market-rates/ftir
+FTIR spectrometer,Materials and cleanroom,hour,United States,USD,companies,5,60,71,205,2026-12-23,https://labweave.co/labs/market-rates/ftir
+Thermal analysis (DSC or TGA),Materials and cleanroom,hour,United States,USD,other universities,5,47,64.11,83,2026-12-23,https://labweave.co/labs/market-rates/thermal-analysis
+Ellipsometer or profilometer,Materials and cleanroom,hour,United States,USD,other universities,5,49,50,65,2026-12-23,https://labweave.co/labs/market-rates/ellipsometer
+Electron beam lithography,Materials and cleanroom,hour,United States,USD,other universities,6,78.88,84.5,133,2026-12-23,https://labweave.co/labs/market-rates/e-beam-lithography
+Electron beam lithography,Materials and cleanroom,hour,United States,USD,companies,6,198.5,251.25,322.38,2026-12-23,https://labweave.co/labs/market-rates/e-beam-lithography
+Mask aligner or photolithography,Materials and cleanroom,hour,United States,USD,other universities,6,31.75,58.5,97.63,2026-12-23,https://labweave.co/labs/market-rates/mask-aligner
+Mask aligner or photolithography,Materials and cleanroom,hour,United States,USD,companies,5,61,104.5,132,2026-12-23,https://labweave.co/labs/market-rates/mask-aligner
+Plasma etching (RIE or DRIE),Materials and cleanroom,hour,United States,USD,other universities,6,57.51,72.5,84,2026-12-23,https://labweave.co/labs/market-rates/dry-etch
+Plasma etching (RIE or DRIE),Materials and cleanroom,hour,United States,USD,companies,5,121.25,144.5,205,2026-12-23,https://labweave.co/labs/market-rates/dry-etch
+"Film deposition (evaporator, sputter, ALD, CVD)",Materials and cleanroom,hour,United States,USD,other universities,7,48,58,85.65,2026-12-23,https://labweave.co/labs/market-rates/film-deposition
+"Film deposition (evaporator, sputter, ALD, CVD)",Materials and cleanroom,hour,United States,USD,companies,6,90,124,193.25,2026-12-23,https://labweave.co/labs/market-rates/film-deposition
+Cleanroom access,Materials and cleanroom,hour,United States,USD,other universities,6,34.05,58.1,66.25,2026-12-23,https://labweave.co/labs/market-rates/cleanroom-access
+Cleanroom access,Materials and cleanroom,hour,United States,USD,companies,5,67,108,134.45,2026-12-23,https://labweave.co/labs/market-rates/cleanroom-access
+UV-Vis spectrophotometer,Materials and cleanroom,hour,United States,USD,other universities,5,42.5,50,68.35,2026-12-23,https://labweave.co/labs/market-rates/uv-vis
+UV-Vis spectrophotometer,Materials and cleanroom,hour,United States,USD,companies,5,75,101,182.5,2026-12-23,https://labweave.co/labs/market-rates/uv-vis
+Technical staff time,Staff time and analysis,hour,United States,USD,other universities,118,81.25,125,181.02,2026-12-23,https://labweave.co/labs/market-rates/staff-time
+Technical staff time,Staff time and analysis,hour,United States,USD,companies,94,106.13,166.5,227.75,2026-12-23,https://labweave.co/labs/market-rates/staff-time
+Technical staff time,Staff time and analysis,hour,Europe,EUR,other universities,17,33.49,50,59.97,2026-12-23,https://labweave.co/labs/market-rates/staff-time
+Technical staff time,Staff time and analysis,hour,Europe,EUR,companies,16,53.63,85.56,130.26,2026-12-23,https://labweave.co/labs/market-rates/staff-time
+Training on an instrument,Staff time and analysis,hour,United States,USD,other universities,25,50,85,132,2026-12-23,https://labweave.co/labs/market-rates/training
+Training on an instrument,Staff time and analysis,hour,United States,USD,companies,21,80,120,151.97,2026-12-23,https://labweave.co/labs/market-rates/training
+Training on an instrument,Staff time and analysis,hour,Europe,EUR,other universities,6,26.69,52.85,70.98,2026-12-23,https://labweave.co/labs/market-rates/training
+Bioinformatics analysis,Staff time and analysis,hour,United States,USD,other universities,14,114.75,147,186.94,2026-12-23,https://labweave.co/labs/market-rates/bioinformatics
+Bioinformatics analysis,Staff time and analysis,hour,United States,USD,companies,12,116.25,149.5,266.63,2026-12-23,https://labweave.co/labs/market-rates/bioinformatics
+Bioinformatics analysis,Staff time and analysis,hour,Europe,EUR,other universities,7,46.38,70.69,105.15,2026-12-23,https://labweave.co/labs/market-rates/bioinformatics

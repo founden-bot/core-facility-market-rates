@@ -1,2 +1,238 @@
-# core-facility-market-rates
-What core facilities charge other universities and companies for the same service, in the US and Europe: middle price, spread and number of cores. CSV and JSON.
+# Core facility market rates: what universities and companies pay for the same service
+
+University and institute core facilities print what they charge outside customers, each in its own words and units. This dataset puts the same service side by side: an hour on a confocal microscope, a NovaSeq lane, a proteomics run, a paraffin block. It gives the middle price and the middle half of the prices, for customers from other universities and for companies, in the United States and Europe.
+
+**Prices read: 2026-12-23** · 3,499 prices · 423 core facilities · 107 services with a market
+
+| File | What it holds |
+|---|---|
+| [`data/market-rates.csv`](data/market-rates.csv) / [`json`](data/market-rates.json) | One row per service, region and customer: number of cores, lower quarter, middle and upper quarter of their prices |
+
+## United States, in dollars
+
+The middle price, with the number of cores in brackets. An empty cell means fewer than 5 cores print a price.
+
+### Light microscopy
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Confocal microscope, run by the user](https://labweave.co/labs/market-rates/confocal-user) | hour | $52 (26) | $61 (23) |
+| [Confocal microscope, with staff](https://labweave.co/labs/market-rates/confocal-staff) | hour | $85 (9) | $110 (7) |
+| [Spinning disk confocal](https://labweave.co/labs/market-rates/spinning-disk) | hour | $59 (10) | $63 (9) |
+| [Widefield fluorescence microscope](https://labweave.co/labs/market-rates/widefield) | hour | $31 (13) | $62 (12) |
+| [Super-resolution microscope](https://labweave.co/labs/market-rates/super-resolution) | hour | $60 (7) | $87 (7) |
+| [Multiphoton microscope](https://labweave.co/labs/market-rates/multiphoton) | hour | $53 (8) | $72 (8) |
+| [Light sheet microscope](https://labweave.co/labs/market-rates/light-sheet) | hour | $45 (7) | $50 (7) |
+| [Slide scanning, brightfield](https://labweave.co/labs/market-rates/slide-scan) | slide | $14.12 (10) | $31 (6) |
+| [Slide scanning, fluorescence](https://labweave.co/labs/market-rates/slide-scan-fluorescence) | slide | $22 (8) | $55 (6) |
+| [Image analysis workstation](https://labweave.co/labs/market-rates/image-workstation) | hour | $22 (11) | $23 (11) |
+| [Slide scanner time](https://labweave.co/labs/market-rates/slide-scanner-time) | hour | $67 (10) | $71 (8) |
+
+### Electron microscopy
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Transmission electron microscope, run by the user](https://labweave.co/labs/market-rates/tem-user) | hour | $110 (17) | $180 (14) |
+| [Scanning electron microscope, run by the user](https://labweave.co/labs/market-rates/sem-user) | hour | $72 (18) | $158 (17) |
+| [FIB-SEM](https://labweave.co/labs/market-rates/fib-sem) | hour | $120 (13) | $250 (10) |
+| [Cryo-EM at 300 kV (Titan Krios)](https://labweave.co/labs/market-rates/cryo-em-300kv) | day | $2,399 (7) |  |
+| [Cryo-EM screening at 200 kV](https://labweave.co/labs/market-rates/cryo-em-screening) | hour | $111 (8) | $240 (6) |
+| [Ultramicrotome](https://labweave.co/labs/market-rates/ultramicrotome) | hour | $52 (6) |  |
+
+### Flow cytometry and cell sorting
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Flow cytometer, run by the user](https://labweave.co/labs/market-rates/analyzer-user) | hour | $90 (15) | $100 (15) |
+| [Flow cytometer, with staff](https://labweave.co/labs/market-rates/analyzer-staff) | hour | $146 (6) | $170 (5) |
+| [Cell sorting with an operator](https://labweave.co/labs/market-rates/sorter-staff) | hour | $197 (11) | $197 (9) |
+| [Cell sorter, run by the user](https://labweave.co/labs/market-rates/sorter-user) | hour | $125 (7) | $170 (7) |
+| [Imaging flow cytometer](https://labweave.co/labs/market-rates/imaging-cytometer) | hour | $117 (5) | $123 (5) |
+
+### Sequencing runs
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Sanger sequencing](https://labweave.co/labs/market-rates/sanger) | reaction | $7.50 (9) | $8.50 (8) |
+| [NextSeq 1000/2000 P1 flow cell](https://labweave.co/labs/market-rates/nextseq-p1) | flow cell | $1,957 (12) | $2,072 (11) |
+| [NextSeq 1000/2000 P2 flow cell](https://labweave.co/labs/market-rates/nextseq-p2) | flow cell | $3,847 (11) | $4,326 (10) |
+| [NextSeq 2000 P3 flow cell](https://labweave.co/labs/market-rates/nextseq-p3) | flow cell | $5,253 (7) | $4,972 (8) |
+| [NextSeq 2000 P4 flow cell](https://labweave.co/labs/market-rates/nextseq-p4) | flow cell | $6,644 (6) | $5,737 (6) |
+| [MiSeq v3 run](https://labweave.co/labs/market-rates/miseq-v3) | run | $2,367 (6) | $2,300 (5) |
+| [MiSeq i100 25M run](https://labweave.co/labs/market-rates/miseq-i100) | run | $1,620 (7) | $1,620 (5) |
+| [NovaSeq X 25B lane, 300 cycles](https://labweave.co/labs/market-rates/novaseq-x-25b-lane) | lane | $3,421 (6) | $3,445 (6) |
+| [NovaSeq X 10B lane, 300 cycles](https://labweave.co/labs/market-rates/novaseq-x-10b-lane) | lane | $1,934 (8) | $1,918 (7) |
+| [NovaSeq X 10B flow cell, 300 cycles](https://labweave.co/labs/market-rates/novaseq-x-10b) | flow cell | $14,000 (5) |  |
+| [NovaSeq X 25B flow cell, 300 cycles](https://labweave.co/labs/market-rates/novaseq-x-25b) | flow cell | $23,708 (6) |  |
+| [PacBio Revio SMRT Cell](https://labweave.co/labs/market-rates/revio-cell) | cell | $2,205 (6) |  |
+| [NovaSeq X 1.5B flow cell, 100 cycles](https://labweave.co/labs/market-rates/novaseq-x-1-5b-100) | flow cell | $3,474 (6) |  |
+| [NovaSeq X 10B flow cell, 100 cycles](https://labweave.co/labs/market-rates/novaseq-x-10b-100) | flow cell | $11,200 (5) |  |
+
+### Library preparation and sample QC
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [mRNA library preparation](https://labweave.co/labs/market-rates/mrna-library) | sample | $152 (20) | $164 (18) |
+| [Total RNA library preparation](https://labweave.co/labs/market-rates/total-rna-library) | sample | $220 (16) | $250 (13) |
+| [Small RNA library preparation](https://labweave.co/labs/market-rates/small-rna-library) | sample | $200 (12) | $200 (9) |
+| [Whole-genome DNA library preparation](https://labweave.co/labs/market-rates/dna-library) | sample | $119 (24) | $134 (21) |
+| [Exome library with capture](https://labweave.co/labs/market-rates/exome-library) | sample | $358 (6) |  |
+| [ChIP-seq, CUT&RUN or ATAC-seq library](https://labweave.co/labs/market-rates/chip-atac-library) | sample | $178 (10) | $200 (9) |
+| [16S or amplicon library](https://labweave.co/labs/market-rates/amplicon-library) | sample | $96 (6) | $129 (5) |
+| [Long-read library (PacBio or Nanopore)](https://labweave.co/labs/market-rates/long-read-library) | sample | $921 (8) | $921 (6) |
+| [Bioanalyzer, TapeStation or Fragment Analyzer](https://labweave.co/labs/market-rates/bioanalyzer) | sample | $15 (19) | $15.50 (18) |
+| [Qubit or fluorometric quantification](https://labweave.co/labs/market-rates/qubit) | sample | $6.53 (10) | $7 (9) |
+| [DNA extraction](https://labweave.co/labs/market-rates/dna-extraction) | sample | $47 (8) | $47 (7) |
+| [RNA extraction](https://labweave.co/labs/market-rates/rna-extraction) | sample | $48 (5) |  |
+| [Low-input RNA library preparation](https://labweave.co/labs/market-rates/low-input-rna-library) | sample | $193 (5) |  |
+
+### Single-cell and spatial
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [10x Genomics 3' gene expression](https://labweave.co/labs/market-rates/10x-3prime) | sample | $2,491 (6) | $2,491 (6) |
+| [10x Genomics single-cell ATAC](https://labweave.co/labs/market-rates/10x-atac) | sample | $3,475 (6) | $3,475 (6) |
+
+### Proteomics and mass spectrometry
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Whole proteome, label-free or DIA](https://labweave.co/labs/market-rates/proteome-lfq) | sample | $466 (7) | $674 (6) |
+| [Protein digestion](https://labweave.co/labs/market-rates/digestion) | sample | $63 (9) | $95 (8) |
+| [Intact protein mass](https://labweave.co/labs/market-rates/intact-mass) | sample | $129 (9) | $140 (8) |
+| [Orbitrap or timsTOF instrument time](https://labweave.co/labs/market-rates/orbitrap-hour) | hour | $137 (14) | $179 (14) |
+| [Triple quadrupole LC-MS time](https://labweave.co/labs/market-rates/triple-quad-hour) | hour | $93 (7) | $136 (6) |
+| [MALDI-TOF time](https://labweave.co/labs/market-rates/maldi-hour) | hour | $155 (7) | $228 (8) |
+| [MALDI-TOF mass of a sample](https://labweave.co/labs/market-rates/maldi-sample) | sample | $51 (7) | $100 (6) |
+| [Accurate mass of a small molecule](https://labweave.co/labs/market-rates/small-molecule-ms) | sample | $82 (8) | $143 (7) |
+| [Untargeted metabolomics](https://labweave.co/labs/market-rates/metabolomics-untargeted) | sample | $180 (5) | $240 (5) |
+| [Targeted metabolomics panel](https://labweave.co/labs/market-rates/metabolomics-targeted) | sample | $126 (9) | $126 (9) |
+| [Lipidomics](https://labweave.co/labs/market-rates/lipidomics) | sample | $147 (9) | $188 (7) |
+| [LC-MS/MS run of a prepared peptide sample](https://labweave.co/labs/market-rates/lcms-run) | run | $173 (7) | $244 (6) |
+
+### Histology and pathology
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Paraffin processing and embedding](https://labweave.co/labs/market-rates/embedding) | block | $15 (11) | $21 (7) |
+| [Unstained paraffin section](https://labweave.co/labs/market-rates/unstained-section) | slide | $5.50 (9) | $5.14 (7) |
+| [Frozen section](https://labweave.co/labs/market-rates/cryosection) | slide | $10 (7) |  |
+| [H&E slide](https://labweave.co/labs/market-rates/he-stain) | slide | $12.14 (15) | $21 (10) |
+| [Special stain](https://labweave.co/labs/market-rates/special-stain) | slide | $19.50 (13) | $27 (9) |
+| [Immunohistochemistry, one antibody](https://labweave.co/labs/market-rates/ihc) | slide | $47 (11) | $63 (8) |
+| [RNAscope or in situ hybridization](https://labweave.co/labs/market-rates/rnascope) | slide | $232 (5) |  |
+| [Tissue processing without embedding](https://labweave.co/labs/market-rates/tissue-processing) | sample | $10 (5) |  |
+
+### NMR, X-ray and biophysics
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [NMR at 600 to 700 MHz](https://labweave.co/labs/market-rates/nmr-600) | hour | $25 (5) |  |
+| [X-ray diffraction, powder or thin film](https://labweave.co/labs/market-rates/powder-xrd) | hour | $60 (9) | $140 (8) |
+| [Isothermal titration calorimetry](https://labweave.co/labs/market-rates/itc) | hour |  | $75 (5) |
+| [Circular dichroism](https://labweave.co/labs/market-rates/circular-dichroism) | hour |  | $75 (5) |
+| [Dynamic light scattering](https://labweave.co/labs/market-rates/light-scattering) | hour | $50 (8) | $75 (9) |
+| [Small-angle X-ray scattering (SAXS)](https://labweave.co/labs/market-rates/saxs) | hour | $62 (5) | $165 (5) |
+
+### Animal models and imaging
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Small-animal MRI](https://labweave.co/labs/market-rates/mouse-mri) | hour | $307 (7) | $368 (5) |
+| [Micro-CT](https://labweave.co/labs/market-rates/mouse-ct) | hour | $172 (8) | $195 (8) |
+| [Small-animal PET or SPECT](https://labweave.co/labs/market-rates/mouse-pet) | hour | $221 (6) | $331 (6) |
+| [Optical imaging of animals (IVIS)](https://labweave.co/labs/market-rates/ivis) | hour | $124 (7) | $150 (7) |
+| [Small-animal ultrasound](https://labweave.co/labs/market-rates/ultrasound) | hour | $135 (5) |  |
+| [Sperm cryopreservation of a mouse line](https://labweave.co/labs/market-rates/sperm-freezing) | line | $1,617 (6) |  |
+| [IVF for a mouse line](https://labweave.co/labs/market-rates/ivf) | project | $4,400 (5) |  |
+| [Rederivation of a mouse line](https://labweave.co/labs/market-rates/rederivation) | line | $2,800 (7) |  |
+
+### Cells, vectors and screening
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Mycoplasma test](https://labweave.co/labs/market-rates/mycoplasma-test) | sample | $41 (7) | $54 (6) |
+| [PBMC isolation](https://labweave.co/labs/market-rates/pbmc) | sample | $266 (7) | $297 (7) |
+| [Luminex or MSD plate](https://labweave.co/labs/market-rates/luminex-plate) | plate | $150 (5) | $200 (5) |
+| [Plate reader](https://labweave.co/labs/market-rates/plate-reader) | hour | $55 (9) | $66 (9) |
+| [High-content imager](https://labweave.co/labs/market-rates/high-content-imager) | hour | $114 (7) | $113 (5) |
+| [Liquid handling robot](https://labweave.co/labs/market-rates/liquid-handler) | hour | $124 (8) | $184 (6) |
+
+### Materials and cleanroom
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [X-ray photoelectron spectroscopy (XPS)](https://labweave.co/labs/market-rates/xps) | hour | $95 (7) | $193 (6) |
+| [Atomic force microscope](https://labweave.co/labs/market-rates/afm) | hour | $61 (12) | $157 (11) |
+| [FTIR spectrometer](https://labweave.co/labs/market-rates/ftir) | hour | $50 (7) | $71 (5) |
+| [Thermal analysis (DSC or TGA)](https://labweave.co/labs/market-rates/thermal-analysis) | hour | $64 (5) |  |
+| [Ellipsometer or profilometer](https://labweave.co/labs/market-rates/ellipsometer) | hour | $50 (5) |  |
+| [Electron beam lithography](https://labweave.co/labs/market-rates/e-beam-lithography) | hour | $85 (6) | $251 (6) |
+| [Mask aligner or photolithography](https://labweave.co/labs/market-rates/mask-aligner) | hour | $59 (6) | $105 (5) |
+| [Plasma etching (RIE or DRIE)](https://labweave.co/labs/market-rates/dry-etch) | hour | $73 (6) | $145 (5) |
+| [Film deposition (evaporator, sputter, ALD, CVD)](https://labweave.co/labs/market-rates/film-deposition) | hour | $58 (7) | $124 (6) |
+| [Cleanroom access](https://labweave.co/labs/market-rates/cleanroom-access) | hour | $58 (6) | $108 (5) |
+| [UV-Vis spectrophotometer](https://labweave.co/labs/market-rates/uv-vis) | hour | $50 (5) | $101 (5) |
+
+### Staff time and analysis
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Technical staff time](https://labweave.co/labs/market-rates/staff-time) | hour | $125 (118) | $167 (94) |
+| [Training on an instrument](https://labweave.co/labs/market-rates/training) | hour | $85 (25) | $120 (21) |
+| [Bioinformatics analysis](https://labweave.co/labs/market-rates/bioinformatics) | hour | $147 (14) | $150 (12) |
+
+## Europe, in euros
+
+| Service | Per | Other universities | Companies |
+|---|---|---|---|
+| [Confocal microscope, run by the user](https://labweave.co/labs/market-rates/confocal-user) | hour | €24 (17) | €68 (13) |
+| [Spinning disk confocal](https://labweave.co/labs/market-rates/spinning-disk) | hour | €27 (6) |  |
+| [Widefield fluorescence microscope](https://labweave.co/labs/market-rates/widefield) | hour | €13.34 (15) | €36 (10) |
+| [Super-resolution microscope](https://labweave.co/labs/market-rates/super-resolution) | hour | €19.71 (6) | €79 (6) |
+| [Multiphoton microscope](https://labweave.co/labs/market-rates/multiphoton) | hour | €25 (5) |  |
+| [Light sheet microscope](https://labweave.co/labs/market-rates/light-sheet) | hour | €15.90 (7) | €75 (5) |
+| [Image analysis workstation](https://labweave.co/labs/market-rates/image-workstation) | hour | €10 (7) |  |
+| [Slide scanner time](https://labweave.co/labs/market-rates/slide-scanner-time) | hour | €21 (5) |  |
+| [Stereo microscope](https://labweave.co/labs/market-rates/stereo-microscope) | hour | €5.73 (5) |  |
+| [Transmission electron microscope, run by the user](https://labweave.co/labs/market-rates/tem-user) | hour | €68 (8) | €178 (9) |
+| [Scanning electron microscope, run by the user](https://labweave.co/labs/market-rates/sem-user) | hour | €49 (8) | €97 (8) |
+| [FIB-SEM](https://labweave.co/labs/market-rates/fib-sem) | hour | €59 (5) | €197 (5) |
+| [Cryo-EM at 300 kV (Titan Krios)](https://labweave.co/labs/market-rates/cryo-em-300kv) | day | €2,450 (5) |  |
+| [Flow cytometer, run by the user](https://labweave.co/labs/market-rates/analyzer-user) | hour | €49 (9) | €96 (12) |
+| [Flow cytometer, with staff](https://labweave.co/labs/market-rates/analyzer-staff) | hour |  | €143 (6) |
+| [Cell sorting with an operator](https://labweave.co/labs/market-rates/sorter-staff) | hour | €90 (13) | €162 (15) |
+| [Nanopore PromethION flow cell](https://labweave.co/labs/market-rates/promethion-cell) | flow cell | €1,160 (5) |  |
+| [mRNA library preparation](https://labweave.co/labs/market-rates/mrna-library) | sample | €142 (5) |  |
+| [Whole-genome DNA library preparation](https://labweave.co/labs/market-rates/dna-library) | sample | €107 (5) |  |
+| [Paraffin processing and embedding](https://labweave.co/labs/market-rates/embedding) | block | €7.89 (5) |  |
+| [H&E slide](https://labweave.co/labs/market-rates/he-stain) | slide | €4.08 (5) |  |
+| [Technical staff time](https://labweave.co/labs/market-rates/staff-time) | hour | €50 (17) | €86 (16) |
+| [Training on an instrument](https://labweave.co/labs/market-rates/training) | hour | €53 (6) |  |
+| [Bioinformatics analysis](https://labweave.co/labs/market-rates/bioinformatics) | hour | €71 (7) |  |
+
+## Do companies pay more?
+
+Of the 321 US cores in the data, 96 ask everyone outside the same price. The 145 that print a price for universities and one for companies ask companies 1.4 times as much, at the middle core.
+
+## How it was made
+
+- Every price was printed on the core's own public page on the day it was read. Two separate readings decided which service a price belongs to, and a third where they differed.
+- A core counts once per service, with the middle of its own prices when it prints several. A rate that several cores of one institution share counts once.
+- Prices for members, federal users and start-ups, discounts, night rates and bulk steps are left out.
+- European prices are converted to euros at the European Central Bank's rate of 2026-12-22.
+- A core sets its own prices, and its quote is what binds.
+
+## Use it
+
+- **You run a core:** [see where your own prices stand](https://labweave.co/labs/market-rates/core). The first three services are free. For a research office there is [one view of all cores of an institution](https://labweave.co/labs/market-rates/institution).
+- **You set rates for outside customers:** [how to set external rates for a core facility](https://labweave.co/blog/core-facility-external-rates) explains the rules and the steps.
+- **You buy lab work:** each service on [Labweave](https://labweave.co/labs/market-rates) shows cores from the lowest price to the highest, and every core's own price list has a link to the page it is printed on.
+
+A number that looks wrong is worth an issue here.
+
+## Cite and license
+
+Labweave. *Core facility market rates in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25552409](https://doi.org/10.5281/zenodo.25552409)
+
+The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the facilities.
