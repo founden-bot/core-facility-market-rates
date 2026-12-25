@@ -227,6 +227,8 @@ Of the 321 US cores in the data, 96 ask everyone outside the same price. The 145
 
 - **You run a core:** [see where your own prices stand](https://labweave.co/labs/market-rates/core). The first three services are free. For a research office there is [one view of all cores of an institution](https://labweave.co/labs/market-rates/institution).
 - **You set rates for outside customers:** [how to set external rates for a core facility](https://labweave.co/blog/core-facility-external-rates) explains the rules and the steps.
+- **Compare labs side by side (44 experiments):** [compare US and European cores and CROs](https://labweave.co/labs/compare) by indicative published price range, typical turnaround time, accepted sample types, and automation.
+- **Request structured quotes from commercial CROs:** [compare 226 contract research labs](https://labweave.co/labs/commercial) across sequencing, proteomics, assays, cell lines, organoids, and animal studies, and send one brief.
 - **You buy lab work:** each service on [Labweave](https://labweave.co/labs/market-rates) shows cores from the lowest price to the highest, and every core's own price list has a link to the page it is printed on.
 
 A number that looks wrong is worth an issue here.
