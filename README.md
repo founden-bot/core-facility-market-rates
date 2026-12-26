@@ -261,3 +261,14 @@ Turn an AI prediction or computational biology finding into an ordered wet-lab v
 - Interactive web planner (free, no account): https://labweave.co/labs/plan
 - Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
 - Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
+
+
+## Commercial CRO Price & Turnaround Transparency (226 US & European Labs)
+
+Across 226 verified US and European commercial CRO websites read in December 2026, only **43 (19%)** publish direct pricing and **72 (32%)** state turnaround times (0 of 21 organoid CROs and 2 of 33 animal-study CROs print a price).
+
+![Price and turnaround transparency across 226 commercial CROs](docs/cro-transparency-2026.png)
+
+- Browse all 226 commercial labs by service area: https://labweave.co/labs/commercial
+- Antibody & protein production CROs (39 labs): https://labweave.co/labs/commercial/antibodies-proteins
+- Plan a wet-lab validation workflow free (1 saved plan free; Pro $19/mo and Lab Team $59/mo add Word & Excel exports across calculators, rate sheets, CRO shortlists, lab comparisons, and journal lists): https://labweave.co/labs/plan and https://labweave.co/pricing
