@@ -240,3 +240,5 @@ A number that looks wrong is worth an issue here.
 Labweave. *Core facility market rates in the US and Europe* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25552409](https://doi.org/10.5281/zenodo.25552409)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the facilities.
+
+- **33 Standardized US Experiment Cost Models (93 configurations, CSV + JSON, CC BY 4.0):** `data/experiment-cost-models-33.csv` · Zenodo DOI https://doi.org/10.5281/zenodo.25644067 · Interactive calculators: https://labweave.co/labs/cost-calculator
