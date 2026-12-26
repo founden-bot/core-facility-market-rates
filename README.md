@@ -272,3 +272,15 @@ Across 226 verified US and European commercial CRO websites read in December 202
 - Browse all 226 commercial labs by service area: https://labweave.co/labs/commercial
 - Antibody & protein production CROs (39 labs): https://labweave.co/labs/commercial/antibodies-proteins
 - Plan a wet-lab validation workflow free (1 saved plan free; Pro $19/mo and Lab Team $59/mo add Word & Excel exports across calculators, rate sheets, CRO shortlists, lab comparisons, and journal lists): https://labweave.co/labs/plan and https://labweave.co/pricing
+
+## New Open Datasets Added (26 December 2026, CC BY 4.0)
+
+- **US & European Shared Wet-Lab Space and Biotech Incubator Prices (135 facilities, 45 with published monthly bench/suite pricing; US median $1,800/mo):**
+  - Data: [`data/shared-lab-space-prices.csv`](data/shared-lab-space-prices.csv) · [`data/shared-lab-space-prices.json`](data/shared-lab-space-prices.json)
+  - Zenodo DOI: https://doi.org/10.5281/zenodo.25652815 (record https://zenodo.org/records/25652816)
+  - Interactive explorer: https://labweave.co/labs/space
+- **US & European Commercial Biotech CRO Pricing and Turnaround Transparency (226 CROs across 14 service categories; 19.0% publish prices, 31.9% state turnarounds):**
+  - Data: [`data/commercial-cro-transparency.csv`](data/commercial-cro-transparency.csv) · [`data/commercial-cro-transparency.json`](data/commercial-cro-transparency.json)
+  - Zenodo DOI: https://doi.org/10.5281/zenodo.25652838 (record https://zenodo.org/records/25652839)
+  - ELIXIR bio.tools: https://bio.tools/labweave_commercial_cro_directory · https://bio.tools/labweave_mcp_server
+  - Interactive directory: https://labweave.co/labs/commercial
