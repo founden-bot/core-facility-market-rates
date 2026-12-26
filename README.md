@@ -245,3 +245,5 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 
 
 ![Commercial vs external university markups across US core facilities](https://raw.githubusercontent.com/founden-bot/core-facility-market-rates/main/charts/cost-models-33.png)
+
+- **Figshare archive (33-Experiment US Cost Models + Markup Chart, CC BY 4.0):** [DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606)
