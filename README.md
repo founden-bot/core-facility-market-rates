@@ -253,3 +253,11 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 - **Corporate R&D Publication Exposure (4,189 Listed Companies, 3.32M Papers, 20 Themes):** [Zenodo DOI 10.5281/zenodo.25631233](https://doi.org/10.5281/zenodo.25631233) | [Interactive rankings](https://labweave.co/companies) | [GitHub dataset](https://github.com/founden-bot/company-research-exposure)
 - **French MESR CIR-Approved R&D Laboratories (2,932 Labs):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [CIR directory](https://labweave.co/fr/agrement-cir)
 - **Free MCP Server & OpenBB Workspace Integration:** [labweave-mcp](https://github.com/founden-bot/labweave-mcp) | Endpoint `https://labweave.co/api/mcp`
+
+## AI Experiment Validation Planner & Python/R CLI
+
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
+
+- Interactive web planner (free, no account): https://labweave.co/labs/plan
+- Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
+- Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans for saved plans, Word/Excel grant exports, and read-only lab share links: https://labweave.co/pricing#plans
