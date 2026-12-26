@@ -247,3 +247,9 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 ![Commercial vs external university markups across US core facilities](https://raw.githubusercontent.com/founden-bot/core-facility-market-rates/main/charts/cost-models-33.png)
 
 - **Figshare archive (33-Experiment US Cost Models + Markup Chart, CC BY 4.0):** [DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606)
+
+## Companion Labweave Open Datasets (CC BY 4.0)
+
+- **Corporate R&D Publication Exposure (4,189 Listed Companies, 3.32M Papers, 20 Themes):** [Zenodo DOI 10.5281/zenodo.25631233](https://doi.org/10.5281/zenodo.25631233) | [Interactive rankings](https://labweave.co/companies) | [GitHub dataset](https://github.com/founden-bot/company-research-exposure)
+- **French MESR CIR-Approved R&D Laboratories (2,932 Labs):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [CIR directory](https://labweave.co/fr/agrement-cir)
+- **Free MCP Server & OpenBB Workspace Integration:** [labweave-mcp](https://github.com/founden-bot/labweave-mcp) | Endpoint `https://labweave.co/api/mcp`
