@@ -284,3 +284,14 @@ Across 226 verified US and European commercial CRO websites read in December 202
   - Zenodo DOI: https://doi.org/10.5281/zenodo.25652838 (record https://zenodo.org/records/25652839)
   - ELIXIR bio.tools: https://bio.tools/labweave_commercial_cro_directory · https://bio.tools/labweave_mcp_server
   - Interactive directory: https://labweave.co/labs/commercial
+
+## Germany Forschungszulage 2026 (FZulG) Eligible EU/EEA CROs
+
+Under Germany's 2026 *Forschungszulage* (FZulG §§ 2–4), outsourced research (*Auftragsforschung*) at EU/EEA labs counts at **70% plus a 20% overhead allowance (84% effective base)** up to EUR 12M/year, returning up to **29.4% for SMEs** (35% rate, max EUR 4.2M/yr) and **21.0% for large enterprises** (25% rate, max EUR 3.0M/yr).
+
+- Dataset: [`data/germany-fzulg-2026-eu-eea-cros.csv`](data/germany-fzulg-2026-eu-eea-cros.csv) (61 verified EU/EEA commercial CROs, including 24 in Germany)
+- Interactive German calculator: [labweave.co/de/forschungszulage](https://labweave.co/de/forschungszulage)
+- Searchable EU/EEA lab directory: [labweave.co/de/auftragsforschung](https://labweave.co/de/auftragsforschung)
+- Electrophysiology & patch clamp CRO comparison: [labweave.co/blog/electrophysiology-patch-clamp-cost](https://labweave.co/blog/electrophysiology-patch-clamp-cost)
+
+![Contract Lab R&D Tax Credit Recovery 2026](charts/fzulg-2026-eu-cros.png)
