@@ -298,3 +298,11 @@ Under Germany's 2026 *Forschungszulage* (FZulG §§ 2–4), outsourced research 
 - Electrophysiology & patch clamp CRO comparison: [labweave.co/blog/electrophysiology-patch-clamp-cost](https://labweave.co/blog/electrophysiology-patch-clamp-cost)
 
 ![Contract Lab R&D Tax Credit Recovery 2026](charts/fzulg-2026-eu-cros.png)
+
+
+## Q1 2027 Commercial CRO Directory (306 US & European Labs)
+
+- Compare all 306 verified commercial CROs across 14 experiment areas (published prices, stated turnaround, GLP/GMP/ISO standards, accepted samples): https://labweave.co/labs/commercial?utm_source=github
+- Request scoped quotes via free mutual-consent matching (shared only with labs you approve; direct quotes, you keep 100% of IP): https://labweave.co/labs/commercial?utm_source=github#quotes
+- Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
+- Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
