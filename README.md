@@ -1,5 +1,8 @@
 # Core facility market rates: what universities and companies pay for the same service
 
+> **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
+
+
 University and institute core facilities print what they charge outside customers, each in its own words and units. This dataset puts the same service side by side: an hour on a confocal microscope, a NovaSeq lane, a proteomics run, a paraffin block. It gives the middle price and the middle half of the prices, for customers from other universities and for companies, in the United States and Europe.
 
 **Prices read: 2026-12-23** · 3,499 prices · 423 core facilities · 107 services with a market
