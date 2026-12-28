@@ -303,6 +303,7 @@ Across 226 verified US and European commercial CRO websites read in December 202
   - [CSV](data/shared-lab-space-prices.csv) · [JSON](data/shared-lab-space-prices.json) · [Browse locations](https://labweave.co/labs/space) · [Calculate bench rent for your stay](https://labweave.co/labs/space#budget)
   - Each location contributes its lowest listed company rate for one full bench. A price per person, shared seat, member-only rate or disputed quote does not qualify. Private lab prices cover the whole room. Rates per bench in a private room and rates per unit of area are separate. Blank prices mean no comparable published rate. See rates_read for each check date and pricing_note for conflicting quotes.
   - [Cite the dataset](https://doi.org/10.5281/zenodo.25652815). The December 26 version counted a disputed rate in St. Louis. It also treated a fume cupboard at Alderley Park and a San Diego office package as private labs. This revision excludes them from those columns. [Original archive](https://zenodo.org/records/25652816).
+  - [Monthly rent by US location](assets/shared-lab-space-pricing-2026.png)
 <!-- lab-space-prices:end -->
 - **US & European Commercial Biotech CRO Pricing and Turnaround Transparency (226 CROs across 14 service categories; 19.0% publish prices, 31.9% state turnarounds):**
   - Data: [`data/commercial-cro-transparency.csv`](data/commercial-cro-transparency.csv) · [`data/commercial-cro-transparency.json`](data/commercial-cro-transparency.json)
