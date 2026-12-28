@@ -251,7 +251,7 @@ Of the 392 US cores in the data, 127 ask everyone outside the same price. The 16
 - **You run a core:** [see where your own prices stand](https://labweave.co/labs/market-rates/core). The first three services are free. For a research office there is [one view of all cores of an institution](https://labweave.co/labs/market-rates/institution).
 - **You set rates for outside customers:** [how to set external rates for a core facility](https://labweave.co/blog/core-facility-external-rates) explains the rules and the steps.
 - **Compare labs side by side (44 experiments):** [compare US and European cores and CROs](https://labweave.co/labs/compare) by indicative published price range, typical turnaround time, accepted sample types, and automation.
-- **Request structured quotes from commercial CROs:** [compare 226 contract research labs](https://labweave.co/labs/commercial) across sequencing, proteomics, assays, cell lines, organoids, and animal studies, and send one brief.
+- **Request structured quotes from commercial CROs:** [compare 356 contract research labs](https://labweave.co/labs/commercial) across sequencing, proteomics, assays, cell lines, organoids, and animal studies, and send one brief.
 - **You buy lab work:** each service on [Labweave](https://labweave.co/labs/market-rates) shows cores from the lowest price to the highest, and every core's own price list has a link to the page it is printed on.
 - **Interactive experiment cost calculators (32 experiments):** [add up a whole experiment](https://labweave.co/labs/cost-calculator) from live US core facility medians with copy-ready grant budget justification wording, including [X-ray crystallography](https://labweave.co/labs/cost-calculator/x-ray-crystallography), [NMR spectroscopy](https://labweave.co/labs/cost-calculator/nmr-spectroscopy), [PacBio Revio long-read sequencing](https://labweave.co/labs/cost-calculator/long-read-sequencing), [cryo-EM screening](https://labweave.co/labs/cost-calculator/cryo-em), [cleanroom and nanofabrication](https://labweave.co/labs/cost-calculator/nanofabrication-cleanroom), [materials characterization (XPS, XRD, AFM, FTIR)](https://labweave.co/labs/cost-calculator/materials-characterization), [protein biophysics (DLS and SAXS)](https://labweave.co/labs/cost-calculator/protein-binding-biophysics), and [mouse colony housing per diem](https://labweave.co/labs/cost-calculator/mouse-housing).
 - **MCP server & technical guide:** query live core facility rates and commercial labs directly from Claude, Cursor, or Python via Labweave's keyless MCP server ([tutorial on DEV.to](https://dev.to/labweave/querying-live-research-core-facility-prices-and-listed-company-rd-pipelines-via-mcp-no-api-key-535c)).
@@ -279,7 +279,7 @@ The compiled data and this README are licensed under [CC BY 4.0](https://creativ
 
 ## AI Experiment Validation Planner & Python/R CLI
 
-Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
+Turn an AI prediction or computational biology finding into an ordered wet-lab validation plan matched to 356 US and European commercial CROs and university core facilities with published indicative prices, typical turnarounds, and quote links:
 
 - Interactive web planner (free, no account): https://labweave.co/labs/plan
 - Python CLI, R client, Google Colab notebook & keyless MCP server (MIT): https://github.com/founden-bot/labweave-mcp
