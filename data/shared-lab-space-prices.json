@@ -1,9 +1,9 @@
 {
-  "read": "2026-12-23",
+  "read": "2026-12-28",
   "license": "CC-BY-4.0",
   "source": "https://labweave.co/labs/space",
-  "count": 135,
-  "priced_count": 45,
+  "count": 140,
+  "priced_count": 46,
   "facilities": [
     {
       "id": "zwt-graz-coworkinglab",
@@ -21,8 +21,13 @@
       "minimum_term": "",
       "includes": "equipment use; workplace permit; hygiene plan",
       "source_url": "https://www.zwt-graz.at/labor-mieten/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#zwt-graz-coworkinglab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "vienna-startup-labs",
@@ -40,8 +45,13 @@
       "minimum_term": "",
       "includes": "bench, lab stool and rolling cabinet; -80°C freezers and nitrogen tanks; fume hoods and centrifuges; glassware and consumables; CO2 and N2; LAN and WiFi",
       "source_url": "https://viennabusinessagency.at/rent-production-and-commercial-spaces/startup-labs-for-rent/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#vienna-startup-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://viennabusinessagency.at/fileadmin/user_upload/wirtschaftsagentur-at/Unternehmensstandort-Wien/Fact-Sheet-Startup-Labs-EN.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "first two years, plus 20% VAT, prices from January 2027",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "lambda-biolab",
@@ -59,8 +69,13 @@
       "minimum_term": "",
       "includes": "calibrated equipment; insurance; biohazard and chemical waste disposal; temperature-monitored personal storage; desk access via partner space",
       "source_url": "https://www.lambconsulting.bio/lambda-biolab/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/switzerland#lambda-biolab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biopole-startlab",
@@ -78,8 +93,13 @@
       "minimum_term": "Renewable three-month periods, at most three years",
       "includes": "cell culture BSL 1 and 2 room; autoclave and washing room; cold rooms; on-site lab manager; waste management; facility management",
       "source_url": "https://www.biopole.ch/workspaces/laboratories/startlab/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/switzerland#biopole-startlab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biopole.ch/workspaces/laboratories/startlab/",
+      "private_lab_source_url": "",
+      "bench_terms": "130 by 75 cm, for at most three years",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "superlab-suisse",
@@ -97,8 +117,13 @@
       "minimum_term": "",
       "includes": "cell culture room, freezer, autoclave, storage; lab management services; vendor discounts",
       "source_url": "https://www.superlabsuisse.com/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/switzerland#superlab-suisse",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "berlinbiocube-berlin-buch",
@@ -116,8 +141,13 @@
       "minimum_term": "",
       "includes": "S2 standard lab building; lab furniture; fume hoods; cold rooms; sculleries; gas bottle room",
       "source_url": "https://www.campusberlinbuch.de/en/immobilien",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#berlinbiocube-berlin-buch",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biomedizinzentrum-dortmund",
@@ -135,8 +165,13 @@
       "minimum_term": "",
       "includes": "S1/S2 biotechnology lab space; supply of technical gases; building services; start-up support",
       "source_url": "https://www.tzdo.de/en/bio-medizin-zentrum-dortmund/?P_168388=5",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#biomedizinzentrum-dortmund",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "life-science-factory",
@@ -154,8 +189,13 @@
       "minimum_term": "",
       "includes": "equipment care; lab coat cleaning; mentoring",
       "source_url": "https://lifescience-factory.com/de/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#life-science-factory",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cellcolab-hamburg",
@@ -173,8 +213,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.cellcolab.com/labor",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#cellcolab-hamburg",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "technologiezentrum-hannover",
@@ -192,8 +237,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.wirtschaftsfoerderung-hannover.de/medien/downloads/de/hannoverimpuls/PDF/Expose_TZ.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#technologiezentrum-hannover",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-heidelberg",
@@ -211,8 +261,13 @@
       "minimum_term": "",
       "includes": "fully licensed labs; furnished office space",
       "source_url": "https://www.biolabs.io/heidelberg",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#biolabs-heidelberg",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biocity-leipzig",
@@ -230,8 +285,13 @@
       "minimum_term": "",
       "includes": "BSL-1/S2 labs; separate WC and tea kitchen; conference rooms for hire",
       "source_url": "https://www.biocity-campus.com/bio-city-leipzig/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#biocity-leipzig",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-tum-munich",
@@ -249,8 +309,13 @@
       "minimum_term": "One bench at a time, one month at a time",
       "includes": "shared equipment, unmetered; permits; lab coats, LN2 and CO2; cold storage; hazardous waste disposal; EH&S support and safety training",
       "source_url": "https://www.biolabs.io/munich",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#biolabs-tum-munich",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/e1a8ea_8c0d78045dee49fbb427cb75ff493798.pdf",
+      "private_lab_source_url": "https://www.biolabs.io/_files/ugd/e1a8ea_8c0d78045dee49fbb427cb75ff493798.pdf",
+      "bench_terms": "",
+      "private_lab_terms": "starting price",
+      "pricing_note": ""
     },
     {
       "id": "izb-martinsried",
@@ -268,8 +333,13 @@
       "minimum_term": "",
       "includes": "fully equipped labs; office space",
       "source_url": "https://www.izb-online.de/en/hotspot-for-life-sciences/offices-and-laboratories/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#izb-martinsried",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "goin2-golm-potsdam",
@@ -287,8 +357,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.tgzp.de/golm-innovationszentrum-goin-2/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#goin2-golm-potsdam",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "goin-golm-potsdam",
@@ -306,8 +381,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.tgzp.de/golm-innovationszentrum-goin/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#goin-golm-potsdam",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "hzdr-innovation-campus-radeberg",
@@ -325,8 +405,13 @@
       "minimum_term": "Short notice availability, also for temporary projects",
       "includes": "",
       "source_url": "https://hzdr-innovation.de/wp-content/uploads/2026/06/Inno-Campus-Faltblatt-Vermietung-WEB-2026v2.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/germany#hzdr-innovation-campus-radeberg",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "bii-copenhagen",
@@ -344,8 +429,13 @@
       "minimum_term": "",
       "includes": "shared equipment; basic consumables; cold storage; glass wash and autoclaving; lab coat supply and cleaning; two 24/7 access cards; utilities",
       "source_url": "https://bii.dk/community/lab-office-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/denmark#bii-copenhagen",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://bii.dk/media/c2jjqxmh/bii-residence.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "consumables and utilities included, plus 25% VAT",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "symbion-private-lab",
@@ -357,14 +447,19 @@
       "biosafety": "",
       "monthly_bench_price": "",
       "monthly_bench_currency": "",
-      "monthly_private_lab_price": 8662,
+      "monthly_private_lab_price": 8662.3,
       "monthly_private_lab_currency": "DKK",
       "published_offers_count": 1,
       "minimum_term": "",
       "includes": "",
       "source_url": "https://symbion.dk/en/produkt/laboratorium/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/denmark#symbion-private-lab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://symbion.dk/en/produkt/laboratorium/",
+      "bench_terms": "",
+      "private_lab_terms": "starting price, plus VAT",
+      "pricing_note": ""
     },
     {
       "id": "symbion-shared-lab",
@@ -382,8 +477,13 @@
       "minimum_term": "",
       "includes": "shared equipment (centrifuges, incubators, LAF benches, fume cupboards); membership flex space; meeting rooms; coffee and tea",
       "source_url": "https://symbion.dk/en/produkt/dele-laboratorium/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/denmark#symbion-shared-lab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://symbion.dk/en/produkt/dele-laboratorium/",
+      "private_lab_source_url": "",
+      "bench_terms": "biosafety level 1, plus VAT",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "dtu-science-park-agern-alle-3",
@@ -401,8 +501,13 @@
       "minimum_term": "Flexible tenancy, space can be adjusted",
       "includes": "reception",
       "source_url": "https://dtusciencepark.com/rentals/laboratory/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/denmark#dtu-science-park-agern-alle-3",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "dtu-science-park-horsholm",
@@ -420,8 +525,13 @@
       "minimum_term": "Flexible terms; space can be adjusted up or down",
       "includes": "",
       "source_url": "https://dtusciencepark.com/rental/laboratory/new-laboratory-building/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/denmark#dtu-science-park-horsholm",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cosymbio-barcelona",
@@ -439,8 +549,13 @@
       "minimum_term": "",
       "includes": "shared equipment; lab waste management; 24h access; janitorial services; office space",
       "source_url": "https://cosymbio.com/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/spain#cosymbio-barcelona",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "parc-cientific-barcelona",
@@ -458,8 +573,13 @@
       "minimum_term": "",
       "includes": "lab furniture; technical gases and utilities; scientific services access; reception, cleaning, security; waste management; 24/365 access",
       "source_url": "https://www.pcb.ub.edu/en/espais/laboratories/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/spain#parc-cientific-barcelona",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "parque-cientifico-uva",
@@ -477,8 +597,13 @@
       "minimum_term": "",
       "includes": "furnished lab with fridge and sink; acid-base cabinet and basic instruments; shared fume hood, Milli-Q water, autoclave-type washer; security and access control; cleaning and maintenance; parking",
       "source_url": "https://fundacion.uva.es/wp-content/uploads/2025/11/Ficha-de-Laboratorios-Edificio-PCUVa.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/spain#parque-cientifico-uva",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "spartners-paris-saclay",
@@ -496,8 +621,13 @@
       "minimum_term": "No commitment; cancel with 30 days notice",
       "includes": "BSL2 cell culture lab; -20°C and -80°C freezers; liquid nitrogen tank; autoclave; waste management; shared equipment, training and maintenance",
       "source_url": "https://www.biolabs.io/spartners",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/france#spartners-paris-saclay",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/e1a8ea_75b4831e1caa48219acc4364ccb715e3.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "nantes-bio-ouest",
@@ -515,8 +645,13 @@
       "minimum_term": "4 months notice (temporary occupancy agreement)",
       "includes": "",
       "source_url": "https://www.nantes-amenagement.fr/wp-content/uploads/2018/07/NMA-Fiches_Bio-Ouest_octobre-2024.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/france#nantes-bio-ouest",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "nantes-biotech",
@@ -534,8 +669,13 @@
       "minimum_term": "",
       "includes": "fibre; meeting rooms and cafeteria; lift; 1 parking space per unit; bike storage",
       "source_url": "https://www.nantes-amenagement.fr/wp-content/uploads/2026/02/HE_Fiche_Biotech.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/france#nantes-biotech",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-hotel-dieu",
@@ -553,8 +693,13 @@
       "minimum_term": "One bench at a time, one month at a time",
       "includes": "",
       "source_url": "https://www.biolabs.io/hotel-dieu",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/france#biolabs-hotel-dieu",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/e1a8ea_7736de5e4f4d46c789efebd5755b8b8c.pdf",
+      "private_lab_source_url": "https://www.biolabs.io/_files/ugd/e1a8ea_7736de5e4f4d46c789efebd5755b8b8c.pdf",
+      "bench_terms": "",
+      "private_lab_terms": "starting price",
+      "pricing_note": ""
     },
     {
       "id": "one-biohub-aberdeen",
@@ -572,8 +717,61 @@
       "minimum_term": "",
       "includes": "perimeter bench, drawers and shelving; ice machine; glass washing; drying cabinet; autoclaves; fume cupboard; freezer room",
       "source_url": "https://onebiohub.com/labandofficespace",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#one-biohub-aberdeen",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
+    },
+    {
+      "id": "biohub-birmingham",
+      "name": "BioHub Birmingham",
+      "operator": "University of Birmingham",
+      "city": "Birmingham",
+      "state": "",
+      "country": "GB",
+      "biosafety": "BSL-2",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
+      "published_offers_count": 0,
+      "minimum_term": "Flexible terms with a flat monthly fee",
+      "includes": "Shared equipment; Full-time lab support; Shared labs and single-occupancy suites",
+      "source_url": "https://www.birmingham.ac.uk/collaborate/enterprise/birmingham-research-park/biohub-birmingham",
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#biohub-birmingham",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
+    },
+    {
+      "id": "phta-birmingham",
+      "name": "Precision Health Technologies Accelerator",
+      "operator": "PHTA",
+      "city": "Birmingham",
+      "state": "",
+      "country": "GB",
+      "biosafety": "CL2",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
+      "published_offers_count": 0,
+      "minimum_term": "",
+      "includes": "Self-contained labs of about 550 to 1,300 sq ft; Shared freezer rooms and glass washing",
+      "source_url": "https://phta.co.uk/our-labs/",
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#phta-birmingham",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "science-creates-st-philips",
@@ -591,8 +789,13 @@
       "minimum_term": "",
       "includes": "autoclave for waste disposal; hazardous waste disposal; waste and recycling; -70C freezer storage; type 2 deionised water; GM biosafety committee; maintenance and lab support",
       "source_url": "https://www.sciencecreates.co.uk/incubators/st-philips",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#science-creates-st-philips",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "babraham-livelabs",
@@ -610,8 +813,13 @@
       "minimum_term": "Three months minimum with one month notice, then rolling one month.",
       "includes": "cold storage; autoclave; purified water; glasswasher; dry ice; health and safety, waste management, training; one bench and one write-up desk for up to two people",
       "source_url": "https://www.babraham.com/livelabs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#babraham-livelabs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "harwell-colabs",
@@ -629,8 +837,13 @@
       "minimum_term": "",
       "includes": "shared facilities; fitted CL2 labs; office workspace",
       "source_url": "https://www.harwellcampus.com/property/colab/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#harwell-colabs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "epicentre-haverhill",
@@ -648,8 +861,13 @@
       "minimum_term": "Contracts from 1 month; a 1 month deposit is held and there is a small set up fee.",
       "includes": "24/7 access to the bench; shared equipment; maintenance; lab support; waste removal; reception and business services; business support; utilities",
       "source_url": "https://www.epicentrehaverhill.co.uk/workspaces/lab-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#epicentre-haverhill",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.epicentrehaverhill.co.uk/workspaces/lab-space/",
+      "private_lab_source_url": "https://www.epicentrehaverhill.co.uk/workspaces/lab-space/",
+      "bench_terms": "starting price, for 1 or 2 people",
+      "private_lab_terms": "starting price",
+      "pricing_note": ""
     },
     {
       "id": "victoria-house-rent-a-bench",
@@ -667,8 +885,13 @@
       "minimum_term": "",
       "includes": "benchtop centrifuges; thermal cycler; scientific balances; pH meter; autoclave; glasswasher; ice machine; purified water",
       "source_url": "https://thepioneergroup.com/space/office-space-11/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#victoria-house-rent-a-bench",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "imperial-incubator-white-city",
@@ -686,8 +909,13 @@
       "minimum_term": "",
       "includes": "shared equipment; on-site support; pay-as-you-go consumables supply centre",
       "source_url": "https://www.imperial.ac.uk/innovation-spaces/starter-benches-and-labs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#imperial-incubator-white-city",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "lab-ready-drummond-street",
@@ -705,8 +933,13 @@
       "minimum_term": "Monthly flexible licence.",
       "includes": "shared lab equipment; fume hoods; freezers; autoclaves; biosafety cabinets; utilities; lab waste removal",
       "source_url": "https://regentsplace.com/lab-space/co-working-lab-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#lab-ready-drummond-street",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://regentsplace.com/lab-space/co-working-lab-space/",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "lbic-rent-a-bench",
@@ -724,8 +957,13 @@
       "minimum_term": "Six-month rolling term, 30 days notice, up to 12 months; up to 2 benches.",
       "includes": "bench in a shared lab; sterilisation suite; waste management; CO2 and LN2; facilities team support",
       "source_url": "https://www.lbic.com/our-spaces/lbic-rent-a-bench/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#lbic-rent-a-bench",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "lbic-mcfadyean",
@@ -743,8 +981,13 @@
       "minimum_term": "Minimum 30 days termination notice.",
       "includes": "rent; service charge; business rates; utilities; reception services; piped CO2, N2 and natural gas; access to meeting rooms",
       "source_url": "https://lbic.com/our-spaces/lbic-mcfadyean/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#lbic-mcfadyean",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "opencell-biohotel",
@@ -762,8 +1005,13 @@
       "minimum_term": "Minimum 3 months for a lab; one month notice.",
       "includes": "water and electricity; clinical, chemical and general waste disposal; glass washing and autoclaving; lab coats laundered; 24/7 access; ultrapure water",
       "source_url": "https://www.opencell.bio/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#opencell-biohotel",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "qmb-innovation-centre",
@@ -781,8 +1029,13 @@
       "minimum_term": "",
       "includes": "integrated support services; glass washer; autoclaves; ice machine; purified water; shared kitchen; 24/7 access",
       "source_url": "https://www.qmbioenterprises.com/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#qmb-innovation-centre",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "alderley-park-coworking-lab",
@@ -794,14 +1047,19 @@
       "biosafety": "",
       "monthly_bench_price": 1000,
       "monthly_bench_currency": "GBP",
-      "monthly_private_lab_price": 1000,
-      "monthly_private_lab_currency": "GBP",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
       "published_offers_count": 3,
       "minimum_term": "",
       "includes": "shared equipment and infrastructure; experienced lab management team; labware washer dryer; autoclave; ultrapure water; clinical, chemical and general waste disposal",
       "source_url": "https://bruntwood.co.uk/our-products/lab-space/open-access-labs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#alderley-park-coworking-lab",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://bruntwood.co.uk/our-products/lab-space/open-access-labs/",
+      "private_lab_source_url": "",
+      "bench_terms": "plus VAT",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biocity-glasgow",
@@ -819,8 +1077,13 @@
       "minimum_term": "",
       "includes": "autoclave; glass wash; drying oven; water purification; clinical waste store; fume cupboards; 24/7 manned security",
       "source_url": "https://thepioneergroup.com/locations/biocity-glasgow",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#biocity-glasgow",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biocity-nottingham",
@@ -838,8 +1101,13 @@
       "minimum_term": "One month notice to take space; three months notice to scale back.",
       "includes": "autoclave; glass wash; cold rooms; -80C freezer storage; ice machine; water purification; clinical waste store; gas and waste solvent stores",
       "source_url": "https://thepioneergroup.com/locations/biocity-nottingham",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#biocity-nottingham",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "begbroke-agilelab",
@@ -857,8 +1125,13 @@
       "minimum_term": "",
       "includes": "bench about 1.8 m with drawer, cupboard and shelving; office hot desk; shared equipment; fume cupboards; technical support",
       "source_url": "https://www.begbroke.ox.ac.uk/space-and-facilities/property-offer/agile-lab",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#begbroke-agilelab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "wood-centre-oxford",
@@ -876,8 +1149,13 @@
       "minimum_term": "Licences or leases from six months.",
       "includes": "shared lab facilities; liquid nitrogen storage; autoclave; water purifier; dark room; 24/7 controlled access; secure compounds for waste",
       "source_url": "https://theoxfordtrust.co.uk/innovation-centres/wood-centre-for-innovation/lab-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#wood-centre-oxford",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "roslin-innovation-centre",
@@ -895,8 +1173,13 @@
       "minimum_term": "Daily, weekly or monthly, for up to 12 months before a long-term lease.",
       "includes": "standard lab equipment; campus facilities; shared support areas and changing facilities",
       "source_url": "https://www.roslininnovationcentre.com/space",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#roslin-innovation-centre",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "the-heath-runcorn",
@@ -914,8 +1197,13 @@
       "minimum_term": "",
       "includes": "benching, storage and sinks; lab layout and installation support; 24/7 access and security; free parking",
       "source_url": "https://theheath.com/spaces/laboratory-semi-tech-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#the-heath-runcorn",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "porton-science-park",
@@ -933,8 +1221,13 @@
       "minimum_term": "Flexible lease terms.",
       "includes": "benching and write-up; 24/7 access; hazardous and clinical waste collection and disposal; shelving and under-bench storage",
       "source_url": "https://www.portonsciencepark.com/labs-for-rent-porton-science-park/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#porton-science-park",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "discovery-park-colab",
@@ -952,8 +1245,13 @@
       "minimum_term": "Flexible licence with easy in, easy out terms.",
       "includes": "lab technician support; autoclaves; fume cupboards; incubators; cell culture facilities; coworking space; business mentoring",
       "source_url": "https://discovery-park.co.uk/shared-lab-space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#discovery-park-colab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "netpark-explorer",
@@ -971,8 +1269,37 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.northeasttechnologypark.com/netpark-explorer",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#netpark-explorer",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
+    },
+    {
+      "id": "sheffield-technology-parks",
+      "name": "Sheffield Technology Parks",
+      "operator": "",
+      "city": "Sheffield",
+      "state": "",
+      "country": "GB",
+      "biosafety": "",
+      "monthly_bench_price": 300,
+      "monthly_bench_currency": "GBP",
+      "monthly_private_lab_price": 2000,
+      "monthly_private_lab_currency": "GBP",
+      "published_offers_count": 2,
+      "minimum_term": "",
+      "includes": "",
+      "source_url": "https://shefftechparks.com/labspace",
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#sheffield-technology-parks",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://shefftechparks.com/labspace",
+      "private_lab_source_url": "https://shefftechparks.com/labspace",
+      "bench_terms": "in a shared lab",
+      "private_lab_terms": "50 m², plus VAT",
+      "pricing_note": ""
     },
     {
       "id": "stevenage-bioscience-catalyst",
@@ -990,8 +1317,13 @@
       "minimum_term": "Lab Hotel lasts six months.",
       "includes": "molecular biology and tissue culture equipment; two office desks; shared Community Lab; business support and mentoring; meeting rooms and reception; One Nucleus membership",
       "source_url": "https://www.stevenagecatalyst.com/space/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/united-kingdom#stevenage-bioscience-catalyst",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "gatewayucc",
@@ -1009,8 +1341,13 @@
       "minimum_term": "",
       "includes": "access to about 400 sq m of bio-laboratory; incubation units; hot desking; mentoring and business support",
       "source_url": "https://www.ucc.ie/en/gateway/about/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#gatewayucc",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "pioneer-cherrywood-dublin",
@@ -1028,8 +1365,13 @@
       "minimum_term": "Month to month.",
       "includes": "autoclave; glass wash; drying oven; ice machine; water purification; clinical waste store",
       "source_url": "https://thepioneergroup.com/locations/cherrywood-campus",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#pioneer-cherrywood-dublin",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "galway-business-innovation-centre",
@@ -1047,8 +1389,13 @@
       "minimum_term": "",
       "includes": "bio-incubator labs with shared equipment; broadband; meeting and conference rooms; mentoring and business guidance",
       "source_url": "https://universityofgalway.ie/innovation/business-innovation-centre/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#galway-business-innovation-centre",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "pts-pavia-life-sciences",
@@ -1066,8 +1413,13 @@
       "minimum_term": "Three-year service contract",
       "includes": "shared areas; internet; reception",
       "source_url": "https://pts.unipv.it/download/1986",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#pts-pavia-life-sciences",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "open-kitchen-labs",
@@ -1085,8 +1437,13 @@
       "minimum_term": "3 months notice",
       "includes": "fixed bench place; dedicated storage space; lab management; waste management; procurement; fumehoods, nitrogen and compressed air",
       "source_url": "https://www.openkitchenlabs.com/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/netherlands#open-kitchen-labs",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://www.openkitchenlabs.com/",
+      "private_lab_source_url": "",
+      "bench_terms": "billed by the year, first member included",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "pivot-park-oss",
@@ -1104,8 +1461,13 @@
       "minimum_term": "",
       "includes": "fume cupboards, biosafety cabinets, incubators; open access lab",
       "source_url": "https://www.pivotpark.com/join-us/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/netherlands#pivot-park-oss",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "kadans-ihub-plus-ultra-utrecht",
@@ -1123,8 +1485,13 @@
       "minimum_term": "",
       "includes": "lab furniture; CO2 tap; space for a fume cupboard; safety cabinet for flammables; emergency eyeshower; WiFi",
       "source_url": "https://www.kadans.com/properties/plus-ultra-utrecht/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/netherlands#kadans-ihub-plus-ultra-utrecht",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://kadans.foleon.com/brochures/plus-ultra-utrecht-i-hub/01-i-hvb",
+      "bench_terms": "",
+      "private_lab_terms": "about 26 m², plus VAT and €5,200 a year in service charges",
+      "pricing_note": ""
     },
     {
       "id": "oslo-cancer-cluster-incubator",
@@ -1142,8 +1509,13 @@
       "minimum_term": "",
       "includes": "basic equipment in shared labs; cold room; laundry room; storage",
       "source_url": "https://oslocancercluster.no/incubator/state-of-the-art-laboratories",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#oslo-cancer-cluster-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "sharelab-oslo",
@@ -1161,8 +1533,13 @@
       "minimum_term": "Office leases: notice from 3 months",
       "includes": "equipment and operations in shared lab",
       "source_url": "https://forskningsparken.no/en/office",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#sharelab-oslo",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ppnt-poznan",
@@ -1180,8 +1557,13 @@
       "minimum_term": "",
       "includes": "fume hoods and gas installations; lab furniture; free parking; advisory services",
       "source_url": "https://ppnt.poznan.pl/en/our-offer/office-and-laboratory-rental",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#ppnt-poznan",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "medeon-labs",
@@ -1199,8 +1581,13 @@
       "minimum_term": "Flexible, short or long term",
       "includes": "all shared equipment; co-working spaces; 24/7 access; no hourly fees",
       "source_url": "https://www.medeon.se/medeon-labs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#medeon-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "a-working-lab-solna",
@@ -1218,8 +1605,13 @@
       "minimum_term": "",
       "includes": "private labs; lab benches in shared premises; meeting rooms; coworking",
       "source_url": "https://www.akademiskahus.se/en/space-solutions/Coworking-Corporate-Park/a-working-lab/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-european-countries#a-working-lab-solna",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "badass-labs",
@@ -1237,8 +1629,13 @@
       "minimum_term": "Three-month minimum",
       "includes": "24/7 access; shared core equipment; cold storage +4°C, -20°C, -80°C and LN2; bio and hazardous waste handling; operational support",
       "source_url": "https://badasslabs.org/lab-space-alameda/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#badass-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "bakar-labs-berkeley",
@@ -1256,8 +1653,13 @@
       "minimum_term": "",
       "includes": "BSL-2 lab space; fume hoods; tissue culture hoods",
       "source_url": "https://bio.bakarlabs.org/faqs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#bakar-labs-berkeley",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://bio.bakarlabs.org/faqs/",
+      "private_lab_source_url": "",
+      "bench_terms": "6 feet, for 1 or 2 people",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "university-lab-partners",
@@ -1275,8 +1677,13 @@
       "minimum_term": "",
       "includes": "shared wet lab equipment; EH&S maintenance; hazardous waste handling and disposal; conference rooms; access to UCI core facilities",
       "source_url": "https://www.universitylabpartners.org/labspace",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#university-lab-partners",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "la-biospace",
@@ -1294,8 +1701,13 @@
       "minimum_term": "",
       "includes": "6 ft bench with drawers and shelves; hazardous and chemical waste removal; shared equipment",
       "source_url": "https://www.calstatela.edu/labiospace/facility",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#la-biospace",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "valley-research-park",
@@ -1313,8 +1725,13 @@
       "minimum_term": "",
       "includes": "all utilities; amenities; shared Wi-Fi; backup power",
       "source_url": "https://www.valleyresearchpark.com/available-labs-1",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#valley-research-park",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://www.valleyresearchpark.com/available-labs-1",
+      "bench_terms": "",
+      "private_lab_terms": "200 to 1,000 sq ft, utilities included",
+      "pricing_note": ""
     },
     {
       "id": "pasadena-bio",
@@ -1332,8 +1749,13 @@
       "minimum_term": "",
       "includes": "8 ft wetlab bench; storage rack; desk and chair; shared use equipment; common areas",
       "source_url": "https://pasadenabio.org/wetlab/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#pasadena-bio",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://pasadenabio.org/wetlab/getting-started/",
+      "private_lab_source_url": "",
+      "bench_terms": "8 feet, with a rack, a desk and a chair",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ucr-life-sciences-incubator",
@@ -1351,8 +1773,13 @@
       "minimum_term": "",
       "includes": "private lab benches; storage; cell and plant incubators, microscopes, fume hoods; internet",
       "source_url": "https://mrb.ucr.edu/life-sciences-incubator",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#ucr-life-sciences-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "prodigy-labs-san-diego",
@@ -1364,14 +1791,19 @@
       "biosafety": "BSL-1",
       "monthly_bench_price": 1800,
       "monthly_bench_currency": "USD",
-      "monthly_private_lab_price": 4500,
-      "monthly_private_lab_currency": "USD",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
       "published_offers_count": 2,
       "minimum_term": "Three-month minimum",
       "includes": "shared LC-MS/MS, GC-MS and HPLC; -80 °C and -20 °C freezers; centrifuges and balances; MilliQ water; hazardous-waste pickup; shared office with WiFi; utilities; 24/7 building access",
       "source_url": "https://prodigy-labs.com/lab-incubator",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#prodigy-labs-san-diego",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://prodigy-labs.com/lab-incubator",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "scintillon-incubator",
@@ -1389,8 +1821,13 @@
       "minimum_term": "Flexible lease terms",
       "includes": "shared capital equipment; SBIR/STTR grantsmanship help",
       "source_url": "https://www.scintillon.org/incubator",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#scintillon-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "csusm-infinity-lab",
@@ -1408,8 +1845,13 @@
       "minimum_term": "Six-month leases",
       "includes": "-20°C and -80°C freezer space; liquid nitrogen; DI and nanopure water; shared equipment; tissue culture room",
       "source_url": "https://www.csusm.edu/innovation/lab/faq/index.html",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#csusm-infinity-lab",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.csusm.edu/innovation/lab/faq/index.html",
+      "private_lab_source_url": "",
+      "bench_terms": "from 7 feet long",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ucsb-cnsi-incubator",
@@ -1427,8 +1869,13 @@
       "minimum_term": "3 to 12 month leases; two year membership, at most 3 years",
       "includes": "electrical, air, vacuum and nitrogen hookups; chemical fume hoods; conference rooms; rate breaks at shared facilities",
       "source_url": "https://www.cnsi.ucsb.edu/innovation/technology-incubator",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#ucsb-cnsi-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.cnsi.ucsb.edu/innovation/technology-incubator",
+      "private_lab_source_url": "",
+      "bench_terms": "5 feet long",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ucsb-oasis-startups",
@@ -1446,8 +1893,13 @@
       "minimum_term": "Month to month, based on available space",
       "includes": "bench station; desk; private meeting booths; 10 visitor passes a month; waste services, DI water, utilities; kitchen",
       "source_url": "https://oasis.ucsb.edu/oasis-membership-partnership/oasis-memberships",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#ucsb-oasis-startups",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://oasis.ucsb.edu/sites/default/files/2026-05/25_12_OASIS_STARTUP04.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "with a desk and the membership",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biocurious-santa-clara",
@@ -1465,8 +1917,13 @@
       "minimum_term": "",
       "includes": "24/7 lab access; equipment; co-working space; community events",
       "source_url": "https://biocurious.org/membership/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#biocurious-santa-clara",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://biocurious.org/membership/",
+      "private_lab_source_url": "",
+      "bench_terms": "6 feet",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "lifespace-labs-vacaville",
@@ -1484,8 +1941,13 @@
       "minimum_term": "No long lease",
       "includes": "6 ft bench with shelves; shared core instruments; 4°C and -20°C storage; biohazard pickup; 24/7 access; shipping and receiving",
       "source_url": "https://www.lifesplabs.com/lab-bench",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/california#lifespace-labs-vacaville",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "fitzsimons-suite-217",
@@ -1503,8 +1965,13 @@
       "minimum_term": "",
       "includes": "shared equipment; autoclaves",
       "source_url": "https://fitzsimonsinnovation.com/spotlight/suite-217-where-early-stage-innovation-takes-root-and-scales-forward/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#fitzsimons-suite-217",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "uconn-tip",
@@ -1522,8 +1989,13 @@
       "minimum_term": "",
       "includes": "Wet labs and office space; Venture support; Access to UConn research community",
       "source_url": "https://innovation.uconn.edu/incubator/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#uconn-tip",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-new-haven",
@@ -1541,8 +2013,13 @@
       "minimum_term": "",
       "includes": "Autoclave; Cold storage to -80C; Hazardous waste management; 24/7 access",
       "source_url": "https://www.biolabs.io/new-haven",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#biolabs-new-haven",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/e2d089_14cb3d27908f4fc6b0fe777cdb90f486.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "uf-sid-martin",
@@ -1560,8 +2037,13 @@
       "minimum_term": "",
       "includes": "$2.2M shared equipment; Fume hood in all labs; BSL-2 cabinets; Lab manager; 24-hour access; Backup generator",
       "source_url": "https://innovate.research.ufl.edu/sid-martin-bio",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#uf-sid-martin",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "colab-haus",
@@ -1577,10 +2059,15 @@
       "monthly_private_lab_currency": "",
       "published_offers_count": 1,
       "minimum_term": "6-month minimum, then month-to-month",
-      "includes": "Utilities; Shared equipment; Waste disposal; 24/7 keyless entry; Wi-Fi; Parking; 50% off lab supplies",
+      "includes": "Utilities; Wi-Fi; Shared equipment; Parking; 24/7 keyless entry",
       "source_url": "https://colabhaus.com",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#colab-haus",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://colabhaus.pages.dev/pages/pricing",
+      "private_lab_source_url": "",
+      "bench_terms": "first month free",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "emory-lab2launch",
@@ -1598,8 +2085,13 @@
       "minimum_term": "",
       "includes": "BSL-2 lab benches; Core equipment; Autoclave and glass washer; Cold storage to -80C and LN2; Procedure rooms (extra fee)",
       "source_url": "https://med.emory.edu/research/research-innovation/hsrbii/lab2launch.html",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#emory-lab2launch",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "uiowa-bioventures",
@@ -1617,8 +2109,13 @@
       "minimum_term": "",
       "includes": "shared equipment room; shared conference space",
       "source_url": "https://researchpark.uiowa.edu/business-incubation/bioventures-center",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#uiowa-bioventures",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "enterpriseworks-uiuc",
@@ -1636,8 +2133,13 @@
       "minimum_term": "",
       "includes": "fume hoods; bench gas and vacuum; eye wash and safety shower; autoclave",
       "source_url": "https://researchpark.illinois.edu/locate-here/lab-spaces/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#enterpriseworks-uiuc",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ku-innovation-park",
@@ -1655,8 +2157,13 @@
       "minimum_term": "",
       "includes": "utilities; taxes and insurance; shared common space; janitorial and parking",
       "source_url": "https://kuinnovationpark.com/faqs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#ku-innovation-park",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "nobic-new-orleans",
@@ -1674,8 +2181,13 @@
       "minimum_term": "",
       "includes": "shared equipment including autoclaves; -80°C freezer; chemical storage approved",
       "source_url": "https://neworleansbio.com/facilities/leasing/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#nobic-new-orleans",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://neworleansbio.com/facilities/leasing/",
+      "private_lab_source_url": "https://neworleansbio.com/facilities/leasing/",
+      "bench_terms": "starting price, plus 15% for shared areas",
+      "private_lab_terms": "starting price, plus 15% for shared areas",
+      "pricing_note": ""
     },
     {
       "id": "innoventure-labs",
@@ -1693,8 +2205,13 @@
       "minimum_term": "",
       "includes": "Permits and safety; Over $2M of equipment; Autoclave, bottle wash, ice; BSL-2 cell culture; Freezers; Office and conference rooms",
       "source_url": "https://innoventurelabs.org/facilities/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#innoventure-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "harvard-life-lab-longwood",
@@ -1704,16 +2221,21 @@
       "state": "MA",
       "country": "US",
       "biosafety": "BSL-2",
-      "monthly_bench_price": 3300,
-      "monthly_bench_currency": "USD",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
       "monthly_private_lab_price": "",
       "monthly_private_lab_currency": "",
       "published_offers_count": 3,
       "minimum_term": "Maximum two years; 30 days' notice",
       "includes": "EHS training and lab permits; Cleaning and waste removal; Equipment maintenance; Centralized purchasing; BSL-1 and BSL-2 space; Cold storage",
       "source_url": "https://therapeutics.hms.harvard.edu/explore/blavatnik-harvard-life-lab-longwood",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#harvard-life-lab-longwood",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-tufts",
@@ -1731,8 +2253,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.biolabs.io/tufts-boston",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#biolabs-tufts",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "umass-boston-vdc",
@@ -1750,8 +2277,13 @@
       "minimum_term": "Month to month",
       "includes": "Lab permits; EHS training and compliance; Equipment maintenance; Cleaning and waste removal; Autoclave and glass wash; Biosafety cabinets and chemical hoods; VIP parking",
       "source_url": "https://vdc.umb.edu/life-science/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#umass-boston-vdc",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "labcentral-238",
@@ -1769,8 +2301,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.labcentral.org/labs-and-facilities/labcentral-238",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#labcentral-238",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "labcentral-700",
@@ -1788,8 +2325,13 @@
       "minimum_term": "Month to month",
       "includes": "permits; waste removal; ordering; training on the instruments",
       "source_url": "https://www.labcentral.org/labs-and-facilities/labcentral-700",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#labcentral-700",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "the-engine",
@@ -1807,8 +2349,13 @@
       "minimum_term": "Month-to-month, no minimum term",
       "includes": "Shared labs; Engineering and prototyping facilities; Office space; Specialized equipment; Operational support; PPE, EHS and waste supplies",
       "source_url": "https://engine.xyz/spaces/residency",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#the-engine",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "umass-dartmouth-cie",
@@ -1826,8 +2373,13 @@
       "minimum_term": "",
       "includes": "Fully equipped research laboratories; Offices; Access to faculty and staff",
       "source_url": "https://umassd.edu/innovate/capabilities--facilities/incubator-space",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#umass-dartmouth-cie",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "umass-lowell-m2d2",
@@ -1845,8 +2397,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.uml.edu/research/m2d2/facilities-services/110-canal.aspx",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#umass-lowell-m2d2",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "mansfield-bio-incubator",
@@ -1864,8 +2421,13 @@
       "minimum_term": "6-month minimum commitment",
       "includes": "Daily laboratory access; Shared bench space and laboratory equipment; Waste disposal and EHS services; Access to equipment procurement program",
       "source_url": "https://www.bioinc.org/membership-rates-2",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#mansfield-bio-incubator",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://www.bioinc.org/membership-rates-2",
+      "private_lab_source_url": "https://www.bioinc.org/membership-rates-2",
+      "bench_terms": "6 feet",
+      "private_lab_terms": "priced by its size",
+      "pricing_note": ""
     },
     {
       "id": "labshares",
@@ -1883,8 +2445,13 @@
       "minimum_term": "from six months",
       "includes": "space; equipment; lab services",
       "source_url": "https://www.labshares.com/guide-for-brokers",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#labshares",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-watertown",
@@ -1902,8 +2469,61 @@
       "minimum_term": "",
       "includes": "24/7 access; EHS support and hazardous waste disposal; Autoclave and dishwasher; Cold storage to -80C and LN2; Tissue culture, microbiology and microscopy rooms",
       "source_url": "https://www.biolabs.io/watertown-usa",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#biolabs-watertown",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/4334b4_e8cb46ecf44e486a9f8d5fc1a867b697.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "4.5 feet",
+      "private_lab_terms": "",
+      "pricing_note": ""
+    },
+    {
+      "id": "labgarden-washington-woburn",
+      "name": "LabGarden, 299 Washington Street",
+      "operator": "LabGarden",
+      "city": "Woburn",
+      "state": "MA",
+      "country": "US",
+      "biosafety": "",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
+      "published_offers_count": 0,
+      "minimum_term": "",
+      "includes": "",
+      "source_url": "https://thelabgarden.com/lab-locations/",
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#labgarden-washington-woburn",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
+    },
+    {
+      "id": "labgarden-henshaw-woburn",
+      "name": "LabGarden, 7-B Henshaw Street",
+      "operator": "LabGarden",
+      "city": "Woburn",
+      "state": "MA",
+      "country": "US",
+      "biosafety": "",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
+      "monthly_private_lab_price": "",
+      "monthly_private_lab_currency": "",
+      "published_offers_count": 0,
+      "minimum_term": "1, 3, 6 or 12 months",
+      "includes": "Four benches; Desks and a meeting room; Waste removal; Parking; 24-hour access",
+      "source_url": "https://thelabgarden.com/7-henshaw-lab-space/",
+      "labweave_url": "https://labweave.co/labs/space/massachusetts#labgarden-henshaw-woburn",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "imet-harbor-launch",
@@ -1921,8 +2541,13 @@
       "minimum_term": "",
       "includes": "Mentoring; Meeting rooms; 24/7 access and security; Business address",
       "source_url": "https://imet.usmd.edu/harborlaunch",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#imet-harbor-launch",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "bugss-your-lab-bench",
@@ -1940,8 +2565,13 @@
       "minimum_term": "Month to month",
       "includes": "2x5 ft bench; 24/7 lab access; -20C and -70C storage; Biohazard waste disposal; Common equipment and autoclaves; Technical assistance",
       "source_url": "https://bugssonline.org/membership/entrepreneur/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#bugss-your-lab-bench",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "usm-biotech-incubator",
@@ -1951,7 +2581,7 @@
       "state": "ME",
       "country": "US",
       "biosafety": "",
-      "monthly_bench_price": 667,
+      "monthly_bench_price": 666.67,
       "monthly_bench_currency": "USD",
       "monthly_private_lab_price": "",
       "monthly_private_lab_currency": "",
@@ -1959,8 +2589,13 @@
       "minimum_term": "Six month periods, renewable up to two years",
       "includes": "200 sq ft bench space; 24/7 key access; Shared equipment; Tissue culture labs; Wi-Fi, kitchenette, conference room",
       "source_url": "https://usm.maine.edu/biotech-incubator/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#usm-biotech-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://usm.maine.edu/biotech-incubator/",
+      "private_lab_source_url": "",
+      "bench_terms": "200 sq ft of bench space",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "umich-ncrc-incubator",
@@ -1978,8 +2613,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://regents.umich.edu/files/meetings/10-26/2026-10-I-1.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/michigan#umich-ncrc-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://regents.umich.edu/files/meetings/10-26/2026-10-I-1.pdf",
+      "private_lab_source_url": "https://regents.umich.edu/files/meetings/10-26/2026-10-I-1.pdf",
+      "bench_terms": "240 sq ft of a shared lab",
+      "private_lab_terms": "720 sq ft, three benches",
+      "pricing_note": ""
     },
     {
       "id": "wmed-innovation-center",
@@ -1991,14 +2631,19 @@
       "biosafety": "",
       "monthly_bench_price": "",
       "monthly_bench_currency": "",
-      "monthly_private_lab_price": 1663,
+      "monthly_private_lab_price": 1662.5,
       "monthly_private_lab_currency": "USD",
       "published_offers_count": 3,
       "minimum_term": "",
       "includes": "24/7 access for resident companies; shared scientific equipment; free hot beverages and monthly luncheons",
       "source_url": "https://wmed.edu/innovationcenter/whatwedo",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/michigan#wmed-innovation-center",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://wmed.edu/sites/default/files/Rental%20Rates%20Starting%20July%202025.pdf",
+      "bench_terms": "",
+      "private_lab_terms": "798 sq ft, first year",
+      "pricing_note": ""
     },
     {
       "id": "vancamp-incubator",
@@ -2016,8 +2661,13 @@
       "minimum_term": "",
       "includes": "fume hoods; autoclave; -80°C freezer; tissue culture room; deionized water",
       "source_url": "https://msufoundation.org/vancamp-incubator/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/michigan#vancamp-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "missouri-innovation-center",
@@ -2035,8 +2685,13 @@
       "minimum_term": "Month-to-month memberships or multi-year leases",
       "includes": "fume hoods; -80°C and -20°C storage; RO/DI water; autoclave; Mizzou EHS safety programme",
       "source_url": "https://missouriinnovation.com/facilities",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#missouri-innovation-center",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cic-st-louis",
@@ -2046,16 +2701,21 @@
       "state": "MO",
       "country": "US",
       "biosafety": "",
-      "monthly_bench_price": 600,
-      "monthly_bench_currency": "USD",
+      "monthly_bench_price": "",
+      "monthly_bench_currency": "",
       "monthly_private_lab_price": "",
       "monthly_private_lab_currency": "",
-      "published_offers_count": 2,
+      "published_offers_count": 1,
       "minimum_term": "30 days notice for a shared bench, 90 days for a private lab",
       "includes": "personal protective equipment; small benchtop instruments; training on instruments; shared lab equipment; autoclaves; biohazard waste removal",
       "source_url": "https://cic.com/lab-space/st-louis/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#cic-st-louis",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": "CIC lists $600 a month per person on the lab page and per bench on the location page. Confirm the billing unit before comparing rents."
     },
     {
       "id": "biolabs-nc",
@@ -2073,8 +2733,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.biolabs.io/nc",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#biolabs-nc",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ndsu-biotech-innovation-core",
@@ -2092,8 +2757,13 @@
       "minimum_term": "Month to month",
       "includes": "laboratory space; specialized equipment; experienced technical staff",
       "source_url": "https://www.ndsu.edu/biotech-innovation-core/incubator-services",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#ndsu-biotech-innovation-core",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "unh-bic",
@@ -2111,8 +2781,13 @@
       "minimum_term": "",
       "includes": "BSL-2 equipment; Autoclave and glasswasher; RODI water; Conference rooms and desks",
       "source_url": "https://manchester.unh.edu/node/1138",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#unh-bic",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-princeton",
@@ -2130,8 +2805,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.biolabs.io/princeton-biolabs",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#biolabs-princeton",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "ilse-incubator",
@@ -2149,8 +2829,13 @@
       "minimum_term": "",
       "includes": "Built-out lab suites or shared lab space; Core instrumentation",
       "source_url": "https://ilsebio.com/incubator/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#ilse-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "unr-bel",
@@ -2168,8 +2853,13 @@
       "minimum_term": "Flexible, no long-term lease",
       "includes": "chemical and biological waste services; fume hoods; biosafety cabinet; autoclave; ultralow freezers; one pipet set per bench",
       "source_url": "https://www.unr.edu/ncar/bel",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#unr-bel",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-nyu-langone",
@@ -2187,8 +2877,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.biolabs.io/nyulangone",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/new-york#biolabs-nyu-langone",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/749f3d_d93afe3e40d24684b8e20f001684a7c8.pdf",
+      "private_lab_source_url": "https://www.biolabs.io/_files/ugd/749f3d_d93afe3e40d24684b8e20f001684a7c8.pdf",
+      "bench_terms": "",
+      "private_lab_terms": "starting price",
+      "pricing_note": ""
     },
     {
       "id": "alexandria-launchlabs",
@@ -2206,8 +2901,13 @@
       "minimum_term": "",
       "includes": "Dedicated lab and office space; Core equipment; Operational services",
       "source_url": "https://www.alexandrialaunchlabs.com",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/new-york#alexandria-launchlabs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "harlem-biospace-mink",
@@ -2225,8 +2925,13 @@
       "minimum_term": "6-month commitment",
       "includes": "",
       "source_url": "https://www.harlembiospace.com/hb-mink",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/new-york#harlem-biospace-mink",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://www.harlembiospace.com/hb-mink",
+      "bench_terms": "",
+      "private_lab_terms": "with an office, starting price",
+      "pricing_note": ""
     },
     {
       "id": "harlem-biospace-sweets",
@@ -2244,8 +2949,13 @@
       "minimum_term": "6-month commitment",
       "includes": "24/7 equipment access; Cell-culture incubators and hoods; Autoclaves; Chemical fume hoods; Cold storage; Biohazard and chemical disposal; Utilities, Wi-Fi and printing",
       "source_url": "https://www.harlembiospace.com/incubator",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/new-york#harlem-biospace-sweets",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cwru-11000-cedar",
@@ -2263,8 +2973,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://case.edu/cedar-incubator/facilities",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/ohio#cwru-11000-cedar",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "rev1-labs-columbus",
@@ -2282,8 +2997,13 @@
       "minimum_term": "No long-term contracts (printed in the plan cards)",
       "includes": "unlimited 24-hour access; high-speed wi-fi; mailbox; conference room space",
       "source_url": "https://www.rev1ventures.com/rev1labs/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/ohio#rev1-labs-columbus",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://www.rev1ventures.com/rev1labs/",
+      "bench_terms": "",
+      "private_lab_terms": "starting price",
+      "pricing_note": ""
     },
     {
       "id": "utoledo-nitschke",
@@ -2301,8 +3021,13 @@
       "minimum_term": "",
       "includes": "standard utilities; cleaning and maintenance; wireless internet; 24/7 access",
       "source_url": "https://www.utoledo.edu/incubator/facilities/nitschke-complex/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/ohio#utoledo-nitschke",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "uo-pape-innovation-center",
@@ -2320,8 +3045,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://knightcampus.uoregon.edu/pape-family-innovation-center",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#uo-pape-innovation-center",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://knightcampus.uoregon.edu/sites/default/files/2025-09/innovation_center_application_2025_0.pdf",
+      "private_lab_source_url": "https://knightcampus.uoregon.edu/sites/default/files/2025-09/innovation_center_application_2025_0.pdf",
+      "bench_terms": "with a locked cabinet and a desk",
+      "private_lab_terms": "room 205, 220 sq ft, no fume hood",
+      "pricing_note": ""
     },
     {
       "id": "pa-biotech-center",
@@ -2339,8 +3069,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://pabiocenter.org/facilities/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/pennsylvania#pa-biotech-center",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "b-labs-cira",
@@ -2358,8 +3093,13 @@
       "minimum_term": "",
       "includes": "Benchtop equipment; Biosafety cabinets and CO2 incubators; Cold rooms; Glasswash rooms; Emergency power; Liquid nitrogen freezers",
       "source_url": "https://www.brandywinerealty.com/blabs",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/pennsylvania#b-labs-cira",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-philadelphia",
@@ -2377,8 +3117,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.biolabs.io/philly",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/pennsylvania#biolabs-philadelphia",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cic-philadelphia",
@@ -2394,10 +3139,15 @@
       "monthly_private_lab_currency": "",
       "published_offers_count": 2,
       "minimum_term": "30 days notice for a shared bench, 90 days for a private lab",
-      "includes": "Benches and stools; Lab equipment; Hazardous waste pickup; Fume hoods and biosafety cabinets; Autoclaves; -80C freezers; 24/7 building access",
+      "includes": "Benches and stools; Lab equipment; Hazardous waste pickup; Fume hoods and biosafety cabinets; -80C freezers; 24/7 building access",
       "source_url": "https://cic.com/lab-space/philadelphia/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/pennsylvania#cic-philadelphia",
+      "rates_read": "2026-12-28",
+      "bench_source_url": "https://cic.com/lab-space/philadelphia/",
+      "private_lab_source_url": "",
+      "bench_terms": "starting price, for teams of up to 4",
+      "private_lab_terms": "",
+      "pricing_note": "CIC lists private benches from $7,800 each per month for three or more on the lab page and from $3,600 each on the location page. Ask for the minimum and total in writing."
     },
     {
       "id": "dakota-bioworx",
@@ -2415,8 +3165,13 @@
       "minimum_term": "Month-to-month and longer",
       "includes": "utility essentials; ready-to-use equipment",
       "source_url": "https://dakotabioworx.org/who-we-are/our-facility/lab-rentals/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#dakota-bioworx",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "acc-bioscience-incubator",
@@ -2434,8 +3189,13 @@
       "minimum_term": "",
       "includes": "shared instrumentation; -20°C and -80°C freezers; liquid nitrogen; storage for consumables and reagents",
       "source_url": "https://sites.austincc.edu/incubator/facility/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/texas#acc-bioscience-incubator",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "cubio-houston",
@@ -2453,8 +3213,13 @@
       "minimum_term": "",
       "includes": "1 bench top space; desk and chair; 2 to 3 parking spaces; 2 hours a month capital raise mentorship",
       "source_url": "https://cubioinnovation.com/lab-spaces/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/texas#cubio-houston",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "https://cubioinnovation.com/lab-spaces/",
+      "bench_terms": "",
+      "private_lab_terms": "10x10 ft, 100 sq ft, 1 bench top space, 1 desk",
+      "pricing_note": ""
     },
     {
       "id": "tmc-therapeutic-labs",
@@ -2472,8 +3237,13 @@
       "minimum_term": "",
       "includes": "N2, CO2, vacuum and compressed air; shared BSL2 cell culture labs; monitored cold storage; glass wash and autoclave; dry ice and liquid nitrogen; 24/7 building access",
       "source_url": "https://www.tmc.edu/innovation/wp-content/uploads/sites/3/2026/04/Therapeutic-Labs-Leasing-One-Pager.pdf",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/texas#tmc-therapeutic-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "altitude-lab-slc",
@@ -2491,8 +3261,13 @@
       "minimum_term": "",
       "includes": "professionally managed laboratory; $1M of technology and tools; cold and chemical storage; professional lab service; conference rooms; free lunch; parking; programming",
       "source_url": "https://altitudelab.org/how-altitude-works",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#altitude-lab-slc",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "vtcrc-cogro-labs",
@@ -2510,8 +3285,13 @@
       "minimum_term": "",
       "includes": "Utilities; Use of specialized equipment; Personal protective gear; Shared office suite access; Lockable cabinet and locker",
       "source_url": "https://vtcrc.com/?p=71439",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#vtcrc-cogro-labs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "biolabs-uvm",
@@ -2529,8 +3309,13 @@
       "minimum_term": "",
       "includes": "24/7 access; Autoclaves, fume hoods, cold storage; EHS support and hazardous waste management; PPE and safety training",
       "source_url": "https://www.biolabs.io/burlington",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#biolabs-uvm",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "https://www.biolabs.io/_files/ugd/4334b4_5f1ccee85be74b10b57b587a9f42384c.pdf",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "comotion-labs-uw",
@@ -2548,8 +3333,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://comotion.uw.edu/startups-incubation/comotion-labs",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#comotion-labs-uw",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     },
     {
       "id": "forward-biolabs",
@@ -2567,8 +3357,13 @@
       "minimum_term": "",
       "includes": "",
       "source_url": "https://www.forwardbiolabs.org/",
-      "labweave_url": "https://labweave.co/labs/space",
-      "rates_read": "2026-12-23"
+      "labweave_url": "https://labweave.co/labs/space/other-us-states#forward-biolabs",
+      "rates_read": "2026-12-23",
+      "bench_source_url": "",
+      "private_lab_source_url": "",
+      "bench_terms": "",
+      "private_lab_terms": "",
+      "pricing_note": ""
     }
   ]
 }

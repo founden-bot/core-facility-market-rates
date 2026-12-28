@@ -298,10 +298,12 @@ Across 226 verified US and European commercial CRO websites read in December 202
 
 ## New Open Datasets Added (26 December 2026, CC BY 4.0)
 
-- **US & European Shared Wet-Lab Space and Biotech Incubator Prices (135 facilities, 45 with published monthly bench/suite pricing; US median $1,800/mo):**
-  - Data: [`data/shared-lab-space-prices.csv`](data/shared-lab-space-prices.csv) · [`data/shared-lab-space-prices.json`](data/shared-lab-space-prices.json)
-  - Zenodo DOI: https://doi.org/10.5281/zenodo.25652815 (record https://zenodo.org/records/25652816)
-  - Interactive explorer: https://labweave.co/labs/space
+<!-- lab-space-prices:start -->
+- **Shared lab and biotech incubator rents in the US and Europe** (23 Dec 2026 to 28 Dec 2026). 140 locations, 46 with at least one published price. The median for a full bench is $1,900 a month across 18 US locations.
+  - [CSV](data/shared-lab-space-prices.csv) · [JSON](data/shared-lab-space-prices.json) · [Browse locations](https://labweave.co/labs/space) · [Calculate bench rent for your stay](https://labweave.co/labs/space#budget)
+  - Each location contributes its lowest listed company rate for one full bench. A price per person, shared seat, member-only rate or disputed quote does not qualify. Private lab prices cover the whole room. Rates per bench in a private room and rates per unit of area are separate. Blank prices mean no comparable published rate. See rates_read for each check date and pricing_note for conflicting quotes.
+  - [Cite the dataset](https://doi.org/10.5281/zenodo.25652815). The December 26 version counted a disputed rate in St. Louis. It also treated a fume cupboard at Alderley Park and a San Diego office package as private labs. This revision excludes them from those columns. [Original archive](https://zenodo.org/records/25652816).
+<!-- lab-space-prices:end -->
 - **US & European Commercial Biotech CRO Pricing and Turnaround Transparency (226 CROs across 14 service categories; 19.0% publish prices, 31.9% state turnarounds):**
   - Data: [`data/commercial-cro-transparency.csv`](data/commercial-cro-transparency.csv) · [`data/commercial-cro-transparency.json`](data/commercial-cro-transparency.json)
   - Zenodo DOI: https://doi.org/10.5281/zenodo.25652838 (record https://zenodo.org/records/25652839)
