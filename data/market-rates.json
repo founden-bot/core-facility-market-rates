@@ -10,7 +10,7 @@
   "lower_quarter": 38.5,
   "middle": 52,
   "upper_quarter": 79.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-user"
  },
  {
@@ -24,7 +24,7 @@
   "lower_quarter": 43.08,
   "middle": 61.18,
   "upper_quarter": 93.78,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-user"
  },
  {
@@ -34,11 +34,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 17,
-  "lower_quarter": 22,
-  "middle": 23.54,
-  "upper_quarter": 30.63,
-  "prices_read": "2026-12-23",
+  "cores": 18,
+  "lower_quarter": 22.06,
+  "middle": 24.29,
+  "upper_quarter": 33.87,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-user"
  },
  {
@@ -48,11 +48,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "companies",
-  "cores": 13,
-  "lower_quarter": 31.36,
-  "middle": 68.34,
-  "upper_quarter": 130,
-  "prices_read": "2026-12-23",
+  "cores": 14,
+  "lower_quarter": 34.31,
+  "middle": 86.55,
+  "upper_quarter": 131.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-user"
  },
  {
@@ -66,7 +66,7 @@
   "lower_quarter": 65,
   "middle": 85,
   "upper_quarter": 110,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-staff"
  },
  {
@@ -77,10 +77,10 @@
   "currency": "USD",
   "customer": "companies",
   "cores": 7,
-  "lower_quarter": 75.72,
+  "lower_quarter": 75.73,
   "middle": 110,
   "upper_quarter": 203.72,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/confocal-staff"
  },
  {
@@ -94,7 +94,7 @@
   "lower_quarter": 44.94,
   "middle": 58.5,
   "upper_quarter": 63.3,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/spinning-disk"
  },
  {
@@ -108,7 +108,7 @@
   "lower_quarter": 60,
   "middle": 63,
   "upper_quarter": 101.68,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/spinning-disk"
  },
  {
@@ -120,9 +120,9 @@
   "customer": "other universities",
   "cores": 6,
   "lower_quarter": 17.58,
-  "middle": 27.36,
+  "middle": 27.37,
   "upper_quarter": 41.11,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/spinning-disk"
  },
  {
@@ -136,7 +136,7 @@
   "lower_quarter": 26.86,
   "middle": 30.8,
   "upper_quarter": 47.17,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/widefield"
  },
  {
@@ -150,7 +150,7 @@
   "lower_quarter": 31,
   "middle": 61.56,
   "upper_quarter": 108,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/widefield"
  },
  {
@@ -160,11 +160,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 15,
-  "lower_quarter": 8.7,
-  "middle": 13.34,
-  "upper_quarter": 16,
-  "prices_read": "2026-12-23",
+  "cores": 16,
+  "lower_quarter": 9.37,
+  "middle": 14.17,
+  "upper_quarter": 17.15,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/widefield"
  },
  {
@@ -174,11 +174,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "companies",
-  "cores": 10,
-  "lower_quarter": 27.27,
-  "middle": 35.85,
-  "upper_quarter": 39.13,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 28.45,
+  "middle": 37,
+  "upper_quarter": 39.8,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/widefield"
  },
  {
@@ -192,7 +192,7 @@
   "lower_quarter": 45.25,
   "middle": 60,
   "upper_quarter": 81,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/super-resolution"
  },
  {
@@ -206,7 +206,7 @@
   "lower_quarter": 49,
   "middle": 87,
   "upper_quarter": 94.06,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/super-resolution"
  },
  {
@@ -220,7 +220,7 @@
   "lower_quarter": 15.61,
   "middle": 19.71,
   "upper_quarter": 30.72,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/super-resolution"
  },
  {
@@ -231,10 +231,10 @@
   "currency": "EUR",
   "customer": "companies",
   "cores": 6,
-  "lower_quarter": 60.63,
-  "middle": 79.31,
-  "upper_quarter": 102.07,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 60.37,
+  "middle": 79.22,
+  "upper_quarter": 102.19,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/super-resolution"
  },
  {
@@ -248,7 +248,7 @@
   "lower_quarter": 36.87,
   "middle": 53.27,
   "upper_quarter": 79.42,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/multiphoton"
  },
  {
@@ -260,9 +260,9 @@
   "customer": "companies",
   "cores": 8,
   "lower_quarter": 43.4,
-  "middle": 71.81,
+  "middle": 71.8,
   "upper_quarter": 99.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/multiphoton"
  },
  {
@@ -275,8 +275,8 @@
   "cores": 5,
   "lower_quarter": 25,
   "middle": 25.3,
-  "upper_quarter": 32.05,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 31.88,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/multiphoton"
  },
  {
@@ -286,11 +286,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 39.61,
-  "middle": 45,
-  "upper_quarter": 53.18,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 40.8,
+  "middle": 47.5,
+  "upper_quarter": 62.26,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-sheet"
  },
  {
@@ -300,11 +300,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 7,
-  "lower_quarter": 41.68,
-  "middle": 50,
-  "upper_quarter": 70.18,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 43.34,
+  "middle": 53.18,
+  "upper_quarter": 88,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-sheet"
  },
  {
@@ -315,10 +315,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 7,
-  "lower_quarter": 14.24,
+  "lower_quarter": 14.22,
   "middle": 15.9,
-  "upper_quarter": 24.75,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 24.77,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-sheet"
  },
  {
@@ -330,9 +330,9 @@
   "customer": "companies",
   "cores": 5,
   "lower_quarter": 22.08,
-  "middle": 75.22,
+  "middle": 75.04,
   "upper_quarter": 108,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-sheet"
  },
  {
@@ -346,7 +346,7 @@
   "lower_quarter": 10,
   "middle": 14.12,
   "upper_quarter": 19.88,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scan"
  },
  {
@@ -360,7 +360,7 @@
   "lower_quarter": 25.4,
   "middle": 30.56,
   "upper_quarter": 36.38,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scan"
  },
  {
@@ -374,7 +374,7 @@
   "lower_quarter": 16,
   "middle": 22.1,
   "upper_quarter": 54.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scan-fluorescence"
  },
  {
@@ -388,7 +388,7 @@
   "lower_quarter": 26.35,
   "middle": 54.7,
   "upper_quarter": 73.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scan-fluorescence"
  },
  {
@@ -402,7 +402,7 @@
   "lower_quarter": 18.25,
   "middle": 22.05,
   "upper_quarter": 26.93,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/image-workstation"
  },
  {
@@ -416,7 +416,7 @@
   "lower_quarter": 17.8,
   "middle": 22.5,
   "upper_quarter": 29.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/image-workstation"
  },
  {
@@ -426,11 +426,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 6.36,
-  "middle": 10,
-  "upper_quarter": 14,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 7.17,
+  "middle": 11.5,
+  "upper_quarter": 17.94,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/image-workstation"
  },
  {
@@ -444,7 +444,7 @@
   "lower_quarter": 42.13,
   "middle": 66.54,
   "upper_quarter": 77.71,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scanner-time"
  },
  {
@@ -458,7 +458,7 @@
   "lower_quarter": 51.5,
   "middle": 71.26,
   "upper_quarter": 103.91,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scanner-time"
  },
  {
@@ -467,12 +467,12 @@
   "unit": "hour",
   "region": "Europe",
   "currency": "EUR",
-  "customer": "other universities",
+  "customer": "companies",
   "cores": 5,
-  "lower_quarter": 6,
-  "middle": 20.74,
-  "upper_quarter": 31.1,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 26.45,
+  "middle": 41.26,
+  "upper_quarter": 74.4,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/slide-scanner-time"
  },
  {
@@ -483,10 +483,24 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 5,
-  "lower_quarter": 2.19,
-  "middle": 5.73,
-  "upper_quarter": 10,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 5.71,
+  "middle": 10,
+  "upper_quarter": 10.03,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/stereo-microscope"
+ },
+ {
+  "service": "Stereo microscope",
+  "field": "Light microscopy",
+  "unit": "hour",
+  "region": "Europe",
+  "currency": "EUR",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 10.03,
+  "middle": 20.91,
+  "upper_quarter": 40,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/stereo-microscope"
  },
  {
@@ -500,7 +514,7 @@
   "lower_quarter": 85,
   "middle": 109.6,
   "upper_quarter": 130,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/tem-user"
  },
  {
@@ -514,7 +528,7 @@
   "lower_quarter": 138.75,
   "middle": 180,
   "upper_quarter": 295.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/tem-user"
  },
  {
@@ -524,11 +538,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 56.48,
-  "middle": 68.39,
-  "upper_quarter": 83.86,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 57.21,
+  "middle": 75.64,
+  "upper_quarter": 93,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/tem-user"
  },
  {
@@ -538,11 +552,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "companies",
-  "cores": 9,
-  "lower_quarter": 94.26,
-  "middle": 178,
-  "upper_quarter": 240,
-  "prices_read": "2026-12-23",
+  "cores": 10,
+  "lower_quarter": 100.64,
+  "middle": 175.16,
+  "upper_quarter": 234.89,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/tem-user"
  },
  {
@@ -556,7 +570,7 @@
   "lower_quarter": 52.95,
   "middle": 72.12,
   "upper_quarter": 99.68,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sem-user"
  },
  {
@@ -570,7 +584,7 @@
   "lower_quarter": 80,
   "middle": 158,
   "upper_quarter": 223,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sem-user"
  },
  {
@@ -580,11 +594,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 43.75,
-  "middle": 48.56,
-  "upper_quarter": 64.88,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 45,
+  "middle": 50,
+  "upper_quarter": 75.68,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sem-user"
  },
  {
@@ -594,11 +608,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "companies",
-  "cores": 8,
-  "lower_quarter": 64.27,
-  "middle": 97.13,
-  "upper_quarter": 151.11,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 70.33,
+  "middle": 100,
+  "upper_quarter": 142.45,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sem-user"
  },
  {
@@ -612,7 +626,7 @@
   "lower_quarter": 95.73,
   "middle": 120,
   "upper_quarter": 168,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/fib-sem"
  },
  {
@@ -626,7 +640,7 @@
   "lower_quarter": 166.45,
   "middle": 249.63,
   "upper_quarter": 298,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/fib-sem"
  },
  {
@@ -637,10 +651,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 5,
-  "lower_quarter": 54.07,
-  "middle": 59.23,
-  "upper_quarter": 70.57,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 54.06,
+  "middle": 59.32,
+  "upper_quarter": 70.47,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/fib-sem"
  },
  {
@@ -652,9 +666,9 @@
   "customer": "companies",
   "cores": 5,
   "lower_quarter": 147.02,
-  "middle": 197.35,
+  "middle": 197.09,
   "upper_quarter": 324,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/fib-sem"
  },
  {
@@ -668,7 +682,7 @@
   "lower_quarter": 2173.6,
   "middle": 2399.09,
   "upper_quarter": 3414.57,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cryo-em-300kv"
  },
  {
@@ -679,10 +693,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 5,
-  "lower_quarter": 1110.55,
+  "lower_quarter": 1112.28,
   "middle": 2450,
   "upper_quarter": 2639.79,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cryo-em-300kv"
  },
  {
@@ -692,11 +706,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 79.38,
-  "middle": 111.25,
-  "upper_quarter": 134.29,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 81.5,
+  "middle": 100,
+  "upper_quarter": 134,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cryo-em-screening"
  },
  {
@@ -706,11 +720,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 207.05,
-  "middle": 240,
-  "upper_quarter": 293.5,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 152.2,
+  "middle": 215,
+  "upper_quarter": 284,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cryo-em-screening"
  },
  {
@@ -724,7 +738,7 @@
   "lower_quarter": 30,
   "middle": 52,
   "upper_quarter": 62.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ultramicrotome"
  },
  {
@@ -738,7 +752,7 @@
   "lower_quarter": 57.47,
   "middle": 90,
   "upper_quarter": 108.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-user"
  },
  {
@@ -752,7 +766,7 @@
   "lower_quarter": 65,
   "middle": 100,
   "upper_quarter": 109.64,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-user"
  },
  {
@@ -764,9 +778,9 @@
   "customer": "other universities",
   "cores": 9,
   "lower_quarter": 25,
-  "middle": 48.86,
-  "upper_quarter": 71.76,
-  "prices_read": "2026-12-23",
+  "middle": 48.94,
+  "upper_quarter": 71.67,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-user"
  },
  {
@@ -777,10 +791,10 @@
   "currency": "EUR",
   "customer": "companies",
   "cores": 12,
-  "lower_quarter": 54.94,
-  "middle": 95.68,
-  "upper_quarter": 134.79,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 54.92,
+  "middle": 95.56,
+  "upper_quarter": 134.93,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-user"
  },
  {
@@ -794,7 +808,7 @@
   "lower_quarter": 129.75,
   "middle": 145.5,
   "upper_quarter": 189,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-staff"
  },
  {
@@ -808,7 +822,7 @@
   "lower_quarter": 156,
   "middle": 170,
   "upper_quarter": 200,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-staff"
  },
  {
@@ -821,8 +835,8 @@
   "cores": 6,
   "lower_quarter": 120.25,
   "middle": 143,
-  "upper_quarter": 175.8,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 175.63,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/analyzer-staff"
  },
  {
@@ -836,7 +850,7 @@
   "lower_quarter": 136.75,
   "middle": 197.4,
   "upper_quarter": 218.13,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-staff"
  },
  {
@@ -850,7 +864,7 @@
   "lower_quarter": 150,
   "middle": 197.4,
   "upper_quarter": 200,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-staff"
  },
  {
@@ -864,7 +878,7 @@
   "lower_quarter": 60,
   "middle": 90,
   "upper_quarter": 111.85,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-staff"
  },
  {
@@ -875,10 +889,10 @@
   "currency": "EUR",
   "customer": "companies",
   "cores": 15,
-  "lower_quarter": 109.47,
+  "lower_quarter": 109.49,
   "middle": 162.13,
   "upper_quarter": 190,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-staff"
  },
  {
@@ -892,7 +906,7 @@
   "lower_quarter": 101.9,
   "middle": 124.81,
   "upper_quarter": 154.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-user"
  },
  {
@@ -906,7 +920,7 @@
   "lower_quarter": 127.9,
   "middle": 170,
   "upper_quarter": 177.45,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sorter-user"
  },
  {
@@ -920,7 +934,7 @@
   "lower_quarter": 67.32,
   "middle": 116.5,
   "upper_quarter": 123.38,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/imaging-cytometer"
  },
  {
@@ -934,7 +948,7 @@
   "lower_quarter": 97.57,
   "middle": 123.38,
   "upper_quarter": 155,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/imaging-cytometer"
  },
  {
@@ -944,11 +958,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 9,
-  "lower_quarter": 5.4,
-  "middle": 7.5,
-  "upper_quarter": 12,
-  "prices_read": "2026-12-23",
+  "cores": 10,
+  "lower_quarter": 5.78,
+  "middle": 7.75,
+  "upper_quarter": 11.6,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sanger"
  },
  {
@@ -958,11 +972,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 8,
-  "lower_quarter": 6.7,
-  "middle": 8.5,
-  "upper_quarter": 11.8,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 7.1,
+  "middle": 8,
+  "upper_quarter": 10.4,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sanger"
  },
  {
@@ -972,11 +986,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 12,
-  "lower_quarter": 1703.25,
-  "middle": 1956.5,
-  "upper_quarter": 2565.38,
-  "prices_read": "2026-12-23",
+  "cores": 13,
+  "lower_quarter": 1788,
+  "middle": 1900,
+  "upper_quarter": 2476.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p1"
  },
  {
@@ -986,11 +1000,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 11,
-  "lower_quarter": 1698.7,
-  "middle": 2072,
-  "upper_quarter": 3042,
-  "prices_read": "2026-12-23",
+  "cores": 12,
+  "lower_quarter": 1743.35,
+  "middle": 1998.5,
+  "upper_quarter": 3015,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p1"
  },
  {
@@ -1000,11 +1014,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 11,
-  "lower_quarter": 3298,
-  "middle": 3847.48,
-  "upper_quarter": 5059.5,
-  "prices_read": "2026-12-23",
+  "cores": 12,
+  "lower_quarter": 3391.25,
+  "middle": 3837.24,
+  "upper_quarter": 4886.25,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p2"
  },
  {
@@ -1014,11 +1028,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 10,
-  "lower_quarter": 3106.63,
-  "middle": 4326,
-  "upper_quarter": 5303.75,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 3108.25,
+  "middle": 4054,
+  "upper_quarter": 5201.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p2"
  },
  {
@@ -1028,11 +1042,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 4102,
-  "middle": 5253,
-  "upper_quarter": 5802.5,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 4303.5,
+  "middle": 4950.75,
+  "upper_quarter": 5620.25,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p3"
  },
  {
@@ -1042,11 +1056,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 8,
-  "lower_quarter": 3789.75,
-  "middle": 4971.5,
-  "upper_quarter": 6266.88,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 3820,
+  "middle": 4924,
+  "upper_quarter": 6167,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p3"
  },
  {
@@ -1056,11 +1070,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 4429.39,
-  "middle": 6643.54,
-  "upper_quarter": 7180.63,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 4305.75,
+  "middle": 6317.57,
+  "upper_quarter": 7110.25,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p4"
  },
  {
@@ -1070,11 +1084,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 3905.63,
-  "middle": 5736.75,
-  "upper_quarter": 8346.75,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 4011.25,
+  "middle": 5097,
+  "upper_quarter": 7981.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nextseq-p4"
  },
  {
@@ -1084,11 +1098,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 2150,
+  "cores": 8,
+  "lower_quarter": 2060.63,
   "middle": 2367,
-  "upper_quarter": 3663.25,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 3328.25,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/miseq-v3"
  },
  {
@@ -1098,12 +1112,40 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 2250,
+  "cores": 7,
+  "lower_quarter": 2153.75,
   "middle": 2300,
-  "upper_quarter": 2434,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 2757,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/miseq-v3"
+ },
+ {
+  "service": "MiSeq nano run",
+  "field": "Sequencing runs",
+  "unit": "run",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 787.5,
+  "middle": 889,
+  "upper_quarter": 959,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/miseq-nano"
+ },
+ {
+  "service": "MiSeq nano run",
+  "field": "Sequencing runs",
+  "unit": "run",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 787.5,
+  "middle": 889,
+  "upper_quarter": 959,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/miseq-nano"
  },
  {
   "service": "MiSeq i100 25M run",
@@ -1112,11 +1154,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 1556.88,
-  "middle": 1620,
-  "upper_quarter": 1957.83,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 1528.44,
+  "middle": 1605,
+  "upper_quarter": 1844.24,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/miseq-i100"
  },
  {
@@ -1126,11 +1168,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 1590,
-  "middle": 1620,
-  "upper_quarter": 2185,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 1545,
+  "middle": 1605,
+  "upper_quarter": 2043.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/miseq-i100"
  },
  {
@@ -1140,11 +1182,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 3189,
-  "middle": 3420.5,
-  "upper_quarter": 3481,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 3258,
+  "middle": 3445,
+  "upper_quarter": 3922,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-25b-lane"
  },
  {
@@ -1154,11 +1196,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 3189,
-  "middle": 3444.5,
-  "upper_quarter": 4136.5,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 3258,
+  "middle": 3493,
+  "upper_quarter": 4485.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-25b-lane"
  },
  {
@@ -1168,11 +1210,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 1905.7,
-  "middle": 1934,
-  "upper_quarter": 2021.6,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 1910,
+  "middle": 1950,
+  "upper_quarter": 2086.41,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-10b-lane"
  },
  {
@@ -1182,11 +1224,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 7,
-  "lower_quarter": 1901.4,
-  "middle": 1918,
-  "upper_quarter": 2289.72,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 1905.7,
+  "middle": 1934,
+  "upper_quarter": 2632.08,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-10b-lane"
  },
  {
@@ -1200,7 +1242,7 @@
   "lower_quarter": 10150.25,
   "middle": 14000,
   "upper_quarter": 15280,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-10b"
  },
  {
@@ -1214,7 +1256,7 @@
   "lower_quarter": 23104.06,
   "middle": 23708.13,
   "upper_quarter": 25264.14,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-25b"
  },
  {
@@ -1224,11 +1266,25 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 2100,
-  "middle": 2205,
-  "upper_quarter": 2457.08,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 2130,
+  "middle": 2220,
+  "upper_quarter": 2788.06,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/revio-cell"
+ },
+ {
+  "service": "PacBio Revio SMRT Cell",
+  "field": "Sequencing runs",
+  "unit": "cell",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 2070,
+  "middle": 2304,
+  "upper_quarter": 3300,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/revio-cell"
  },
  {
@@ -1239,10 +1295,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 5,
-  "lower_quarter": 1154.99,
+  "lower_quarter": 1156.79,
   "middle": 1159.86,
   "upper_quarter": 1276.24,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/promethion-cell"
  },
  {
@@ -1256,7 +1312,7 @@
   "lower_quarter": 2882.01,
   "middle": 3474.02,
   "upper_quarter": 4287.19,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-1-5b-100"
  },
  {
@@ -1270,8 +1326,22 @@
   "lower_quarter": 7800,
   "middle": 11200,
   "upper_quarter": 11200,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/novaseq-x-10b-100"
+ },
+ {
+  "service": "MiSeq i100 5M run, 300 cycles",
+  "field": "Sequencing runs",
+  "unit": "run",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 690,
+  "middle": 714,
+  "upper_quarter": 1280,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/miseq-i100-5m"
  },
  {
   "service": "mRNA library preparation",
@@ -1280,11 +1350,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 20,
+  "cores": 24,
   "lower_quarter": 116.75,
-  "middle": 151.75,
-  "upper_quarter": 181.25,
-  "prices_read": "2026-12-23",
+  "middle": 152.82,
+  "upper_quarter": 194,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mrna-library"
  },
  {
@@ -1294,11 +1364,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 18,
+  "cores": 22,
   "lower_quarter": 116.92,
   "middle": 163.5,
-  "upper_quarter": 235,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 236.25,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mrna-library"
  },
  {
@@ -1310,9 +1380,9 @@
   "customer": "other universities",
   "cores": 5,
   "lower_quarter": 83.71,
-  "middle": 142.15,
+  "middle": 142.37,
   "upper_quarter": 151.13,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mrna-library"
  },
  {
@@ -1322,11 +1392,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 16,
-  "lower_quarter": 195.5,
-  "middle": 220.25,
+  "cores": 17,
+  "lower_quarter": 196,
+  "middle": 212.5,
   "upper_quarter": 250,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/total-rna-library"
  },
  {
@@ -1336,11 +1406,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 13,
-  "lower_quarter": 196,
-  "middle": 250,
-  "upper_quarter": 258,
-  "prices_read": "2026-12-23",
+  "cores": 14,
+  "lower_quarter": 199.93,
+  "middle": 246,
+  "upper_quarter": 256,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/total-rna-library"
  },
  {
@@ -1350,11 +1420,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 12,
-  "lower_quarter": 182.09,
-  "middle": 200,
-  "upper_quarter": 259.5,
-  "prices_read": "2026-12-23",
+  "cores": 18,
+  "lower_quarter": 185.63,
+  "middle": 234.67,
+  "upper_quarter": 303.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/small-rna-library"
  },
  {
@@ -1364,11 +1434,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 9,
-  "lower_quarter": 180,
-  "middle": 200,
-  "upper_quarter": 292.79,
-  "prices_read": "2026-12-23",
+  "cores": 14,
+  "lower_quarter": 185.63,
+  "middle": 244.78,
+  "upper_quarter": 312.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/small-rna-library"
  },
  {
@@ -1378,11 +1448,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 24,
+  "cores": 28,
   "lower_quarter": 99.38,
-  "middle": 119,
+  "middle": 120,
   "upper_quarter": 147.63,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dna-library"
  },
  {
@@ -1392,11 +1462,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 21,
+  "cores": 25,
   "lower_quarter": 102.5,
-  "middle": 134,
-  "upper_quarter": 200,
-  "prices_read": "2026-12-23",
+  "middle": 135,
+  "upper_quarter": 167.47,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dna-library"
  },
  {
@@ -1408,9 +1478,9 @@
   "customer": "other universities",
   "cores": 5,
   "lower_quarter": 73.05,
-  "middle": 106.61,
+  "middle": 106.78,
   "upper_quarter": 140.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dna-library"
  },
  {
@@ -1424,7 +1494,7 @@
   "lower_quarter": 270.68,
   "middle": 357.5,
   "upper_quarter": 406,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/exome-library"
  },
  {
@@ -1438,7 +1508,7 @@
   "lower_quarter": 168,
   "middle": 178,
   "upper_quarter": 200,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/chip-atac-library"
  },
  {
@@ -1452,7 +1522,7 @@
   "lower_quarter": 199,
   "middle": 200,
   "upper_quarter": 232.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/chip-atac-library"
  },
  {
@@ -1462,11 +1532,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 58.67,
-  "middle": 96.35,
-  "upper_quarter": 167.25,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 46.9,
+  "middle": 57,
+  "upper_quarter": 96.35,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/amplicon-library"
  },
  {
@@ -1476,11 +1546,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 94.19,
-  "middle": 129,
-  "upper_quarter": 180,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 50.08,
+  "middle": 84.25,
+  "upper_quarter": 120.3,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/amplicon-library"
  },
  {
@@ -1490,11 +1560,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 749.38,
-  "middle": 920.75,
-  "upper_quarter": 1045.18,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 598,
+  "middle": 857.5,
+  "upper_quarter": 997.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/long-read-library"
  },
  {
@@ -1504,11 +1574,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 823.75,
-  "middle": 920.75,
-  "upper_quarter": 1105.67,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 636,
+  "middle": 857.5,
+  "upper_quarter": 984,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/long-read-library"
  },
  {
@@ -1518,11 +1588,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 19,
-  "lower_quarter": 12.88,
+  "cores": 20,
+  "lower_quarter": 12,
   "middle": 15,
   "upper_quarter": 20,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/bioanalyzer"
  },
  {
@@ -1532,11 +1602,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 18,
-  "lower_quarter": 14,
-  "middle": 15.5,
-  "upper_quarter": 19.72,
-  "prices_read": "2026-12-23",
+  "cores": 19,
+  "lower_quarter": 13,
+  "middle": 15,
+  "upper_quarter": 19.45,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/bioanalyzer"
  },
  {
@@ -1546,11 +1616,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 10,
-  "lower_quarter": 5.19,
-  "middle": 6.53,
+  "cores": 11,
+  "lower_quarter": 4.06,
+  "middle": 6.05,
   "upper_quarter": 7,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/qubit"
  },
  {
@@ -1560,11 +1630,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 9,
-  "lower_quarter": 6.25,
+  "cores": 10,
+  "lower_quarter": 4.29,
   "middle": 7,
-  "upper_quarter": 8,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 7.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/qubit"
  },
  {
@@ -1574,11 +1644,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 33.98,
-  "middle": 46.8,
-  "upper_quarter": 59,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 18.9,
+  "middle": 45,
+  "upper_quarter": 56,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dna-extraction"
  },
  {
@@ -1588,11 +1658,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 7,
-  "lower_quarter": 31.31,
-  "middle": 47,
-  "upper_quarter": 61.99,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 19.72,
+  "middle": 43,
+  "upper_quarter": 59,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dna-extraction"
  },
  {
@@ -1606,7 +1676,7 @@
   "lower_quarter": 43.2,
   "middle": 48,
   "upper_quarter": 66.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/rna-extraction"
  },
  {
@@ -1620,8 +1690,22 @@
   "lower_quarter": 115,
   "middle": 192.5,
   "upper_quarter": 238.64,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/low-input-rna-library"
+ },
+ {
+  "service": "DNA methylation library",
+  "field": "Library preparation and sample QC",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 194,
+  "middle": 195,
+  "upper_quarter": 195,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/methylation-library"
  },
  {
   "service": "10x Genomics 3' gene expression",
@@ -1630,11 +1714,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 2143,
-  "middle": 2491,
-  "upper_quarter": 2983.75,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 2156,
+  "middle": 2800,
+  "upper_quarter": 3097.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/10x-3prime"
  },
  {
@@ -1644,12 +1728,40 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 2143,
-  "middle": 2491,
-  "upper_quarter": 2983.75,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 2156,
+  "middle": 2800,
+  "upper_quarter": 3097.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/10x-3prime"
+ },
+ {
+  "service": "10x Genomics Multiome (ATAC and gene expression)",
+  "field": "Single-cell and spatial",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 6,
+  "lower_quarter": 4035.75,
+  "middle": 5068.5,
+  "upper_quarter": 5964,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/10x-multiome"
+ },
+ {
+  "service": "10x Genomics Multiome (ATAC and gene expression)",
+  "field": "Single-cell and spatial",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 6,
+  "lower_quarter": 4035.75,
+  "middle": 5068.5,
+  "upper_quarter": 6378.75,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/10x-multiome"
  },
  {
   "service": "10x Genomics single-cell ATAC",
@@ -1662,7 +1774,7 @@
   "lower_quarter": 3061.75,
   "middle": 3475,
   "upper_quarter": 4031.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/10x-atac"
  },
  {
@@ -1676,7 +1788,7 @@
   "lower_quarter": 3061.75,
   "middle": 3475,
   "upper_quarter": 4813,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/10x-atac"
  },
  {
@@ -1690,7 +1802,7 @@
   "lower_quarter": 430.5,
   "middle": 466.28,
   "upper_quarter": 616.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/proteome-lfq"
  },
  {
@@ -1704,7 +1816,7 @@
   "lower_quarter": 571.63,
   "middle": 674,
   "upper_quarter": 776.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/proteome-lfq"
  },
  {
@@ -1718,7 +1830,7 @@
   "lower_quarter": 52.5,
   "middle": 62.5,
   "upper_quarter": 90,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/digestion"
  },
  {
@@ -1732,7 +1844,7 @@
   "lower_quarter": 69,
   "middle": 95.05,
   "upper_quarter": 132.14,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/digestion"
  },
  {
@@ -1746,7 +1858,7 @@
   "lower_quarter": 52,
   "middle": 129,
   "upper_quarter": 192,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/intact-mass"
  },
  {
@@ -1760,7 +1872,7 @@
   "lower_quarter": 113.75,
   "middle": 139.5,
   "upper_quarter": 240.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/intact-mass"
  },
  {
@@ -1774,7 +1886,7 @@
   "lower_quarter": 104.25,
   "middle": 136.5,
   "upper_quarter": 223.56,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/orbitrap-hour"
  },
  {
@@ -1788,7 +1900,7 @@
   "lower_quarter": 132.07,
   "middle": 179,
   "upper_quarter": 291.65,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/orbitrap-hour"
  },
  {
@@ -1802,7 +1914,7 @@
   "lower_quarter": 87.75,
   "middle": 93,
   "upper_quarter": 144.4,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/triple-quad-hour"
  },
  {
@@ -1816,7 +1928,7 @@
   "lower_quarter": 100.13,
   "middle": 135.75,
   "upper_quarter": 234.61,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/triple-quad-hour"
  },
  {
@@ -1830,7 +1942,7 @@
   "lower_quarter": 101.75,
   "middle": 155,
   "upper_quarter": 264.8,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/maldi-hour"
  },
  {
@@ -1844,7 +1956,7 @@
   "lower_quarter": 154,
   "middle": 228,
   "upper_quarter": 332.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/maldi-hour"
  },
  {
@@ -1858,7 +1970,7 @@
   "lower_quarter": 47,
   "middle": 51,
   "upper_quarter": 91.95,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/maldi-sample"
  },
  {
@@ -1872,7 +1984,7 @@
   "lower_quarter": 81.25,
   "middle": 100,
   "upper_quarter": 138.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/maldi-sample"
  },
  {
@@ -1886,7 +1998,7 @@
   "lower_quarter": 54,
   "middle": 81.75,
   "upper_quarter": 235.26,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/small-molecule-ms"
  },
  {
@@ -1900,7 +2012,7 @@
   "lower_quarter": 100,
   "middle": 142.5,
   "upper_quarter": 282.2,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/small-molecule-ms"
  },
  {
@@ -1910,11 +2022,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 5,
-  "lower_quarter": 105.5,
-  "middle": 180,
-  "upper_quarter": 205,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 99.13,
+  "middle": 142.75,
+  "upper_quarter": 198.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/metabolomics-untargeted"
  },
  {
@@ -1924,11 +2036,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 150,
-  "middle": 240,
-  "upper_quarter": 262,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 151.25,
+  "middle": 197.5,
+  "upper_quarter": 256.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/metabolomics-untargeted"
  },
  {
@@ -1938,11 +2050,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 9,
-  "lower_quarter": 83.31,
-  "middle": 126,
-  "upper_quarter": 150,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 81.65,
+  "middle": 138,
+  "upper_quarter": 156.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/metabolomics-targeted"
  },
  {
@@ -1952,11 +2064,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 9,
-  "lower_quarter": 100,
-  "middle": 126,
-  "upper_quarter": 195,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 110,
+  "middle": 163,
+  "upper_quarter": 197.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/metabolomics-targeted"
  },
  {
@@ -1966,11 +2078,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 9,
-  "lower_quarter": 108,
-  "middle": 147,
-  "upper_quarter": 187.5,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 167.5,
+  "middle": 203.75,
+  "upper_quarter": 273,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/lipidomics"
  },
  {
@@ -1980,11 +2092,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 7,
-  "lower_quarter": 130,
-  "middle": 187.5,
-  "upper_quarter": 261,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 211.88,
+  "middle": 252.5,
+  "upper_quarter": 350,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/lipidomics"
  },
  {
@@ -1998,7 +2110,7 @@
   "lower_quarter": 152,
   "middle": 172.5,
   "upper_quarter": 380.46,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/lcms-run"
  },
  {
@@ -2012,7 +2124,7 @@
   "lower_quarter": 205,
   "middle": 243.75,
   "upper_quarter": 417.88,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/lcms-run"
  },
  {
@@ -2026,7 +2138,7 @@
   "lower_quarter": 13,
   "middle": 15,
   "upper_quarter": 16.89,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/embedding"
  },
  {
@@ -2040,7 +2152,7 @@
   "lower_quarter": 15.48,
   "middle": 21.18,
   "upper_quarter": 27.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/embedding"
  },
  {
@@ -2052,9 +2164,9 @@
   "customer": "other universities",
   "cores": 5,
   "lower_quarter": 5,
-  "middle": 7.89,
+  "middle": 7.91,
   "upper_quarter": 8.61,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/embedding"
  },
  {
@@ -2064,11 +2176,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 9,
-  "lower_quarter": 5,
-  "middle": 5.5,
-  "upper_quarter": 7.59,
-  "prices_read": "2026-12-23",
+  "cores": 10,
+  "lower_quarter": 5.03,
+  "middle": 5.75,
+  "upper_quarter": 7.9,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/unstained-section"
  },
  {
@@ -2078,11 +2190,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 7,
-  "lower_quarter": 4.94,
-  "middle": 5.14,
-  "upper_quarter": 15.47,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 4.97,
+  "middle": 6.57,
+  "upper_quarter": 15.32,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/unstained-section"
  },
  {
@@ -2096,7 +2208,7 @@
   "lower_quarter": 9.04,
   "middle": 10,
   "upper_quarter": 13.37,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cryosection"
  },
  {
@@ -2106,11 +2218,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 15,
-  "lower_quarter": 9.57,
-  "middle": 12.14,
-  "upper_quarter": 17.37,
-  "prices_read": "2026-12-23",
+  "cores": 16,
+  "lower_quarter": 9.7,
+  "middle": 12.67,
+  "upper_quarter": 17.18,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/he-stain"
  },
  {
@@ -2120,11 +2232,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 10,
-  "lower_quarter": 18.03,
-  "middle": 21.08,
-  "upper_quarter": 27.47,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 16.37,
+  "middle": 19.65,
+  "upper_quarter": 26.93,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/he-stain"
  },
  {
@@ -2138,7 +2250,7 @@
   "lower_quarter": 3,
   "middle": 4.08,
   "upper_quarter": 10.81,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/he-stain"
  },
  {
@@ -2152,7 +2264,7 @@
   "lower_quarter": 12,
   "middle": 19.5,
   "upper_quarter": 29.41,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/special-stain"
  },
  {
@@ -2166,7 +2278,7 @@
   "lower_quarter": 18,
   "middle": 27.03,
   "upper_quarter": 54.54,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/special-stain"
  },
  {
@@ -2180,7 +2292,7 @@
   "lower_quarter": 31.58,
   "middle": 47.08,
   "upper_quarter": 65.63,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ihc"
  },
  {
@@ -2194,7 +2306,7 @@
   "lower_quarter": 52.75,
   "middle": 63.27,
   "upper_quarter": 82.07,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ihc"
  },
  {
@@ -2208,7 +2320,7 @@
   "lower_quarter": 112.43,
   "middle": 231.51,
   "upper_quarter": 287,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/rnascope"
  },
  {
@@ -2222,8 +2334,36 @@
   "lower_quarter": 9.93,
   "middle": 10,
   "upper_quarter": 14.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/tissue-processing"
+ },
+ {
+  "service": "NMR at 300 to 500 MHz, run by the user",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "hour",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 10,
+  "lower_quarter": 25,
+  "middle": 34.75,
+  "upper_quarter": 51.94,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/nmr-400"
+ },
+ {
+  "service": "NMR at 300 to 500 MHz, run by the user",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "hour",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 9,
+  "lower_quarter": 46.78,
+  "middle": 69.3,
+  "upper_quarter": 90,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/nmr-400"
  },
  {
   "service": "NMR at 600 to 700 MHz",
@@ -2232,12 +2372,54 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 5,
-  "lower_quarter": 16,
-  "middle": 25,
-  "upper_quarter": 38.28,
-  "prices_read": "2026-12-23",
+  "cores": 12,
+  "lower_quarter": 20.5,
+  "middle": 39.16,
+  "upper_quarter": 56.11,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/nmr-600"
+ },
+ {
+  "service": "NMR at 600 to 700 MHz",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "hour",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 10,
+  "lower_quarter": 43.77,
+  "middle": 73.83,
+  "upper_quarter": 110.56,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/nmr-600"
+ },
+ {
+  "service": "NMR at 800 MHz and above",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "hour",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 23,
+  "middle": 23,
+  "upper_quarter": 37.5,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/nmr-800"
+ },
+ {
+  "service": "NMR at 800 MHz and above",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "hour",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 75,
+  "middle": 79.2,
+  "upper_quarter": 110,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/nmr-800"
  },
  {
   "service": "X-ray diffraction, powder or thin film",
@@ -2246,11 +2428,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 9,
-  "lower_quarter": 50,
-  "middle": 60,
-  "upper_quarter": 71,
-  "prices_read": "2026-12-23",
+  "cores": 12,
+  "lower_quarter": 48,
+  "middle": 60.56,
+  "upper_quarter": 92.21,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/powder-xrd"
  },
  {
@@ -2260,12 +2442,26 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 8,
-  "lower_quarter": 86.25,
-  "middle": 139.94,
-  "upper_quarter": 197.25,
-  "prices_read": "2026-12-23",
+  "cores": 11,
+  "lower_quarter": 90.83,
+  "middle": 138.88,
+  "upper_quarter": 184.73,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/powder-xrd"
+ },
+ {
+  "service": "Single-crystal X-ray structure",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "structure",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 330,
+  "middle": 1075,
+  "upper_quarter": 1200,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/crystal-structure"
  },
  {
   "service": "Isothermal titration calorimetry",
@@ -2278,7 +2474,7 @@
   "lower_quarter": 27.54,
   "middle": 75,
   "upper_quarter": 80,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/itc"
  },
  {
@@ -2292,7 +2488,7 @@
   "lower_quarter": 45,
   "middle": 75,
   "upper_quarter": 100,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/circular-dichroism"
  },
  {
@@ -2306,7 +2502,7 @@
   "lower_quarter": 33.88,
   "middle": 50.15,
   "upper_quarter": 68.69,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-scattering"
  },
  {
@@ -2320,8 +2516,36 @@
   "lower_quarter": 65.25,
   "middle": 75,
   "upper_quarter": 89.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/light-scattering"
+ },
+ {
+  "service": "Single-crystal X-ray dataset",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "dataset",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 7,
+  "lower_quarter": 167.6,
+  "middle": 175,
+  "upper_quarter": 427.5,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/crystal-dataset"
+ },
+ {
+  "service": "Single-crystal X-ray dataset",
+  "field": "NMR, X-ray and biophysics",
+  "unit": "dataset",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 163.2,
+  "middle": 175,
+  "upper_quarter": 600,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/crystal-dataset"
  },
  {
   "service": "Small-angle X-ray scattering (SAXS)",
@@ -2330,11 +2554,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 5,
-  "lower_quarter": 39.5,
-  "middle": 62.34,
-  "upper_quarter": 159,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 45.21,
+  "middle": 67.66,
+  "upper_quarter": 137.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/saxs"
  },
  {
@@ -2344,11 +2568,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 141.68,
-  "middle": 165,
-  "upper_quarter": 190,
-  "prices_read": "2026-12-23",
+  "cores": 6,
+  "lower_quarter": 140.36,
+  "middle": 153.34,
+  "upper_quarter": 183.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/saxs"
  },
  {
@@ -2362,7 +2586,7 @@
   "lower_quarter": 238.25,
   "middle": 306.75,
   "upper_quarter": 318.94,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-mri"
  },
  {
@@ -2376,7 +2600,7 @@
   "lower_quarter": 308.15,
   "middle": 367.5,
   "upper_quarter": 375,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-mri"
  },
  {
@@ -2386,11 +2610,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 8,
-  "lower_quarter": 73.79,
-  "middle": 171.5,
-  "upper_quarter": 192.75,
-  "prices_read": "2026-12-23",
+  "cores": 10,
+  "lower_quarter": 84.97,
+  "middle": 162.63,
+  "upper_quarter": 180.75,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-ct"
  },
  {
@@ -2400,11 +2624,25 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 8,
-  "lower_quarter": 161.75,
-  "middle": 194.78,
-  "upper_quarter": 323.5,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 162.25,
+  "middle": 192,
+  "upper_quarter": 275,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/mouse-ct"
+ },
+ {
+  "service": "Micro-CT",
+  "field": "Animal models and imaging",
+  "unit": "hour",
+  "region": "Europe",
+  "currency": "EUR",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 57.5,
+  "middle": 100,
+  "upper_quarter": 188,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-ct"
  },
  {
@@ -2418,7 +2656,7 @@
   "lower_quarter": 175.75,
   "middle": 221,
   "upper_quarter": 244.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-pet"
  },
  {
@@ -2432,7 +2670,7 @@
   "lower_quarter": 232,
   "middle": 330.5,
   "upper_quarter": 445.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mouse-pet"
  },
  {
@@ -2446,7 +2684,7 @@
   "lower_quarter": 84,
   "middle": 124.4,
   "upper_quarter": 143.55,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ivis"
  },
  {
@@ -2460,7 +2698,7 @@
   "lower_quarter": 117.18,
   "middle": 150,
   "upper_quarter": 200.45,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ivis"
  },
  {
@@ -2474,8 +2712,64 @@
   "lower_quarter": 130.5,
   "middle": 134.91,
   "upper_quarter": 174,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ultrasound"
+ },
+ {
+  "service": "Mouse made with CRISPR, knock-in or conditional",
+  "field": "Animal models and imaging",
+  "unit": "project",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 10000,
+  "middle": 12089,
+  "upper_quarter": 13900,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/knock-in-mouse"
+ },
+ {
+  "service": "Transgenic mouse by DNA injection",
+  "field": "Animal models and imaging",
+  "unit": "project",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 6,
+  "lower_quarter": 6365.72,
+  "middle": 7500.8,
+  "upper_quarter": 8800.4,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/pronuclear-injection"
+ },
+ {
+  "service": "Transgenic mouse by DNA injection",
+  "field": "Animal models and imaging",
+  "unit": "project",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 8201.6,
+  "middle": 9000,
+  "upper_quarter": 10200,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/pronuclear-injection"
+ },
+ {
+  "service": "ES cell injection into blastocysts",
+  "field": "Animal models and imaging",
+  "unit": "project",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 6050,
+  "middle": 6107,
+  "upper_quarter": 6532.44,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/es-injection"
  },
  {
   "service": "Sperm cryopreservation of a mouse line",
@@ -2484,12 +2778,54 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 6,
-  "lower_quarter": 1086.75,
-  "middle": 1616.5,
-  "upper_quarter": 2731.25,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 1000,
+  "middle": 1293,
+  "upper_quarter": 1940,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/sperm-freezing"
+ },
+ {
+  "service": "Sperm cryopreservation of a mouse line",
+  "field": "Animal models and imaging",
+  "unit": "line",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 7,
+  "lower_quarter": 1009,
+  "middle": 1293,
+  "upper_quarter": 2462.52,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/sperm-freezing"
+ },
+ {
+  "service": "Embryo cryopreservation of a mouse line",
+  "field": "Animal models and imaging",
+  "unit": "line",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 7,
+  "lower_quarter": 1599.05,
+  "middle": 1988,
+  "upper_quarter": 3513.25,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/embryo-freezing"
+ },
+ {
+  "service": "Embryo cryopreservation of a mouse line",
+  "field": "Animal models and imaging",
+  "unit": "line",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 2241.34,
+  "middle": 2445.5,
+  "upper_quarter": 4581,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/embryo-freezing"
  },
  {
   "service": "IVF for a mouse line",
@@ -2498,11 +2834,25 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
+  "cores": 7,
+  "lower_quarter": 2340,
+  "middle": 3337,
+  "upper_quarter": 4881.94,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/ivf"
+ },
+ {
+  "service": "IVF for a mouse line",
+  "field": "Animal models and imaging",
+  "unit": "project",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
   "cores": 5,
-  "lower_quarter": 3337,
-  "middle": 4400,
-  "upper_quarter": 5363.88,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 2000,
+  "middle": 6600,
+  "upper_quarter": 6786,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ivf"
  },
  {
@@ -2512,12 +2862,54 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 2264.5,
+  "cores": 9,
+  "lower_quarter": 1900,
   "middle": 2800,
-  "upper_quarter": 4309,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 4411,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/rederivation"
+ },
+ {
+  "service": "Rederivation of a mouse line",
+  "field": "Animal models and imaging",
+  "unit": "line",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 6,
+  "lower_quarter": 2475,
+  "middle": 4203.5,
+  "upper_quarter": 4360,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/rederivation"
+ },
+ {
+  "service": "Mouse cage",
+  "field": "Animal models and imaging",
+  "unit": "day",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 6,
+  "lower_quarter": 1.6,
+  "middle": 2.17,
+  "upper_quarter": 2.31,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/mouse-cage"
+ },
+ {
+  "service": "Mouse cage",
+  "field": "Animal models and imaging",
+  "unit": "day",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 1.45,
+  "middle": 2.06,
+  "upper_quarter": 2.32,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/mouse-cage"
  },
  {
   "service": "Mycoplasma test",
@@ -2526,11 +2918,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 32,
-  "middle": 40.5,
-  "upper_quarter": 106,
-  "prices_read": "2026-12-23",
+  "cores": 8,
+  "lower_quarter": 33,
+  "middle": 54.25,
+  "upper_quarter": 132.84,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mycoplasma-test"
  },
  {
@@ -2540,11 +2932,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 6,
-  "lower_quarter": 34.88,
-  "middle": 53.75,
-  "upper_quarter": 152.5,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 35.75,
+  "middle": 70,
+  "upper_quarter": 133.32,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mycoplasma-test"
  },
  {
@@ -2558,7 +2950,7 @@
   "lower_quarter": 183.45,
   "middle": 266.25,
   "upper_quarter": 283.83,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/pbmc"
  },
  {
@@ -2572,8 +2964,36 @@
   "lower_quarter": 204.38,
   "middle": 297,
   "upper_quarter": 337.1,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/pbmc"
+ },
+ {
+  "service": "Karyotype (G-banding)",
+  "field": "Cells, vectors and screening",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 6,
+  "lower_quarter": 905.93,
+  "middle": 981.37,
+  "upper_quarter": 1079.5,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/karyotype"
+ },
+ {
+  "service": "Karyotype (G-banding)",
+  "field": "Cells, vectors and screening",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 6,
+  "lower_quarter": 952.8,
+  "middle": 1074.5,
+  "upper_quarter": 1231.25,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/karyotype"
  },
  {
   "service": "Luminex or MSD plate",
@@ -2586,7 +3006,7 @@
   "lower_quarter": 120,
   "middle": 150,
   "upper_quarter": 384,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/luminex-plate"
  },
  {
@@ -2600,7 +3020,7 @@
   "lower_quarter": 120,
   "middle": 200,
   "upper_quarter": 384,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/luminex-plate"
  },
  {
@@ -2614,7 +3034,7 @@
   "lower_quarter": 43.5,
   "middle": 55,
   "upper_quarter": 60,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/plate-reader"
  },
  {
@@ -2628,7 +3048,7 @@
   "lower_quarter": 43.5,
   "middle": 66,
   "upper_quarter": 78.75,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/plate-reader"
  },
  {
@@ -2642,7 +3062,7 @@
   "lower_quarter": 97.25,
   "middle": 114,
   "upper_quarter": 119.1,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/high-content-imager"
  },
  {
@@ -2656,7 +3076,21 @@
   "lower_quarter": 96,
   "middle": 113,
   "upper_quarter": 122,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/high-content-imager"
+ },
+ {
+  "service": "High-content imager",
+  "field": "Cells, vectors and screening",
+  "unit": "hour",
+  "region": "Europe",
+  "currency": "EUR",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 9.68,
+  "middle": 11.94,
+  "upper_quarter": 31.14,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/high-content-imager"
  },
  {
@@ -2670,7 +3104,7 @@
   "lower_quarter": 89.5,
   "middle": 123.5,
   "upper_quarter": 260.8,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/liquid-handler"
  },
  {
@@ -2684,7 +3118,7 @@
   "lower_quarter": 109.31,
   "middle": 184,
   "upper_quarter": 267.8,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/liquid-handler"
  },
  {
@@ -2698,7 +3132,7 @@
   "lower_quarter": 73.57,
   "middle": 95,
   "upper_quarter": 96.85,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/xps"
  },
  {
@@ -2712,7 +3146,7 @@
   "lower_quarter": 158.19,
   "middle": 192.88,
   "upper_quarter": 259.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/xps"
  },
  {
@@ -2726,7 +3160,7 @@
   "lower_quarter": 45.88,
   "middle": 60.79,
   "upper_quarter": 80.34,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/afm"
  },
  {
@@ -2740,7 +3174,7 @@
   "lower_quarter": 103,
   "middle": 156.98,
   "upper_quarter": 175,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/afm"
  },
  {
@@ -2750,11 +3184,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 7,
-  "lower_quarter": 35.15,
-  "middle": 50,
-  "upper_quarter": 61.5,
-  "prices_read": "2026-12-23",
+  "cores": 9,
+  "lower_quarter": 31.3,
+  "middle": 39,
+  "upper_quarter": 58,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ftir"
  },
  {
@@ -2764,11 +3198,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 5,
-  "lower_quarter": 60,
-  "middle": 71,
-  "upper_quarter": 205,
-  "prices_read": "2026-12-23",
+  "cores": 7,
+  "lower_quarter": 59,
+  "middle": 63,
+  "upper_quarter": 138,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ftir"
  },
  {
@@ -2782,8 +3216,92 @@
   "lower_quarter": 47,
   "middle": 64.11,
   "upper_quarter": 83,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/thermal-analysis"
+ },
+ {
+  "service": "X-ray fluorescence (XRF), per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 5,
+  "lower_quarter": 60,
+  "middle": 65,
+  "upper_quarter": 65,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/xrf-sample"
+ },
+ {
+  "service": "X-ray fluorescence (XRF), per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 5,
+  "lower_quarter": 115,
+  "middle": 120,
+  "upper_quarter": 120,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/xrf-sample"
+ },
+ {
+  "service": "Carbon and nitrogen isotopes, per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 12,
+  "lower_quarter": 8.79,
+  "middle": 12.5,
+  "upper_quarter": 18.7,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/isotope-cn"
+ },
+ {
+  "service": "Carbon and nitrogen isotopes, per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "companies",
+  "cores": 6,
+  "lower_quarter": 9.61,
+  "middle": 14.67,
+  "upper_quarter": 16.58,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/isotope-cn"
+ },
+ {
+  "service": "Carbon and oxygen isotopes of a carbonate, per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 8,
+  "lower_quarter": 13.94,
+  "middle": 16.8,
+  "upper_quarter": 20.25,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/isotope-carbonate"
+ },
+ {
+  "service": "Hydrogen and oxygen isotopes of water, per sample",
+  "field": "Materials and cleanroom",
+  "unit": "sample",
+  "region": "United States",
+  "currency": "USD",
+  "customer": "other universities",
+  "cores": 6,
+  "lower_quarter": 15.5,
+  "middle": 20.38,
+  "upper_quarter": 22.51,
+  "prices_read": "2026-12-25",
+  "labweave_page": "https://labweave.co/labs/market-rates/isotope-water"
  },
  {
   "service": "Ellipsometer or profilometer",
@@ -2796,7 +3314,7 @@
   "lower_quarter": 49,
   "middle": 50,
   "upper_quarter": 65,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/ellipsometer"
  },
  {
@@ -2810,7 +3328,7 @@
   "lower_quarter": 78.88,
   "middle": 84.5,
   "upper_quarter": 133,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/e-beam-lithography"
  },
  {
@@ -2824,7 +3342,7 @@
   "lower_quarter": 198.5,
   "middle": 251.25,
   "upper_quarter": 322.38,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/e-beam-lithography"
  },
  {
@@ -2838,7 +3356,7 @@
   "lower_quarter": 31.75,
   "middle": 58.5,
   "upper_quarter": 97.63,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mask-aligner"
  },
  {
@@ -2852,7 +3370,7 @@
   "lower_quarter": 61,
   "middle": 104.5,
   "upper_quarter": 132,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/mask-aligner"
  },
  {
@@ -2866,7 +3384,7 @@
   "lower_quarter": 57.51,
   "middle": 72.5,
   "upper_quarter": 84,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dry-etch"
  },
  {
@@ -2880,7 +3398,7 @@
   "lower_quarter": 121.25,
   "middle": 144.5,
   "upper_quarter": 205,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/dry-etch"
  },
  {
@@ -2894,7 +3412,7 @@
   "lower_quarter": 48,
   "middle": 58,
   "upper_quarter": 85.65,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/film-deposition"
  },
  {
@@ -2908,7 +3426,7 @@
   "lower_quarter": 90,
   "middle": 124,
   "upper_quarter": 193.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/film-deposition"
  },
  {
@@ -2922,7 +3440,7 @@
   "lower_quarter": 34.05,
   "middle": 58.1,
   "upper_quarter": 66.25,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cleanroom-access"
  },
  {
@@ -2936,7 +3454,7 @@
   "lower_quarter": 67,
   "middle": 108,
   "upper_quarter": 134.45,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/cleanroom-access"
  },
  {
@@ -2950,7 +3468,7 @@
   "lower_quarter": 42.5,
   "middle": 50,
   "upper_quarter": 68.35,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/uv-vis"
  },
  {
@@ -2964,7 +3482,7 @@
   "lower_quarter": 75,
   "middle": 101,
   "upper_quarter": 182.5,
-  "prices_read": "2026-12-23",
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/uv-vis"
  },
  {
@@ -2974,11 +3492,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 118,
-  "lower_quarter": 81.25,
-  "middle": 125,
-  "upper_quarter": 181.02,
-  "prices_read": "2026-12-23",
+  "cores": 132,
+  "lower_quarter": 81.75,
+  "middle": 120.68,
+  "upper_quarter": 177.68,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/staff-time"
  },
  {
@@ -2988,11 +3506,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 94,
-  "lower_quarter": 106.13,
-  "middle": 166.5,
-  "upper_quarter": 227.75,
-  "prices_read": "2026-12-23",
+  "cores": 109,
+  "lower_quarter": 105,
+  "middle": 150.16,
+  "upper_quarter": 224.99,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/staff-time"
  },
  {
@@ -3002,11 +3520,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "other universities",
-  "cores": 17,
-  "lower_quarter": 33.49,
+  "cores": 23,
+  "lower_quarter": 34.61,
   "middle": 50,
-  "upper_quarter": 59.97,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 80.38,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/staff-time"
  },
  {
@@ -3016,11 +3534,11 @@
   "region": "Europe",
   "currency": "EUR",
   "customer": "companies",
-  "cores": 16,
-  "lower_quarter": 53.63,
+  "cores": 22,
+  "lower_quarter": 51.18,
   "middle": 85.56,
-  "upper_quarter": 130.26,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 131,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/staff-time"
  },
  {
@@ -3030,11 +3548,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 25,
+  "cores": 27,
   "lower_quarter": 50,
   "middle": 85,
-  "upper_quarter": 132,
-  "prices_read": "2026-12-23",
+  "upper_quarter": 133.5,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/training"
  },
  {
@@ -3044,11 +3562,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 21,
-  "lower_quarter": 80,
-  "middle": 120,
-  "upper_quarter": 151.97,
-  "prices_read": "2026-12-23",
+  "cores": 22,
+  "lower_quarter": 82.5,
+  "middle": 127.5,
+  "upper_quarter": 160.99,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/training"
  },
  {
@@ -3059,10 +3577,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 6,
-  "lower_quarter": 26.69,
-  "middle": 52.85,
-  "upper_quarter": 70.98,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 26.67,
+  "middle": 52.67,
+  "upper_quarter": 70.97,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/training"
  },
  {
@@ -3072,11 +3590,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "other universities",
-  "cores": 14,
-  "lower_quarter": 114.75,
-  "middle": 147,
-  "upper_quarter": 186.94,
-  "prices_read": "2026-12-23",
+  "cores": 15,
+  "lower_quarter": 119.5,
+  "middle": 150,
+  "upper_quarter": 185.13,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/bioinformatics"
  },
  {
@@ -3086,11 +3604,11 @@
   "region": "United States",
   "currency": "USD",
   "customer": "companies",
-  "cores": 12,
-  "lower_quarter": 116.25,
-  "middle": 149.5,
-  "upper_quarter": 266.63,
-  "prices_read": "2026-12-23",
+  "cores": 13,
+  "lower_quarter": 120,
+  "middle": 150,
+  "upper_quarter": 265,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/bioinformatics"
  },
  {
@@ -3101,10 +3619,10 @@
   "currency": "EUR",
   "customer": "other universities",
   "cores": 7,
-  "lower_quarter": 46.38,
-  "middle": 70.69,
-  "upper_quarter": 105.15,
-  "prices_read": "2026-12-23",
+  "lower_quarter": 46.35,
+  "middle": 70.33,
+  "upper_quarter": 104.92,
+  "prices_read": "2026-12-25",
   "labweave_page": "https://labweave.co/labs/market-rates/bioinformatics"
  }
 ]
