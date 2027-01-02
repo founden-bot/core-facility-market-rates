@@ -329,3 +329,9 @@ Under Germany's 2026 *Forschungszulage* (FZulG §§ 2–4), outsourced research 
 - Request scoped quotes via free mutual-consent matching (shared only with labs you approve; direct quotes, you keep 100% of IP): https://labweave.co/labs/commercial?utm_source=github#quotes
 - Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
 - Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
+
+## Q1 2027 Companion Benchmarks & Interactive Tools (Labweave)
+- **Full Q1 2027 Biotech Commercial Labs (385), Core Rates (3,931), LIMS Contracts (289), and Preclinical Safety CSVs + Python Quote Benchmarker:** https://founden-bot.github.io/biotech-lab-rates-2027/ ([GitHub repo](https://github.com/founden-bot/biotech-lab-rates-2027))
+- **Interactive Commercial Lab & Core Facility Excel Shortlist Builder (free 3-lab sample):** https://labweave.co/labs/compare/shortlist
+- **LIMS & Lab Software Public Contract Benchmark (260 US + 29 EU public awards, median $26,262/yr):** https://labweave.co/labs/software
+- **Keyless Remote MCP Endpoint (Claude, Cursor, scientific agents):** `https://labweave.co/api/mcp`
