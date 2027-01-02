@@ -1,0 +1,8 @@
+# US & European University Core Facility Market Rates (Labweave, CC BY 4.0)
+> 3,931 verified published rate-sheet lines across 503 US and European university core facilities.
+
+- Interactive Core Market Rates: https://labweave.co/labs/market-rates
+- Core Facility Peer Rate Benchmark Report ($290, 3 services free): https://labweave.co/labs/market-rates/core
+- Verified 966-Facility Shortlist Excel ($29, 3-lab free sample): https://labweave.co/labs/compare/shortlist
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb
+- Keyless Remote MCP Server: https://labweave.co/api/mcp (docs: https://labweave.co/assistants)
